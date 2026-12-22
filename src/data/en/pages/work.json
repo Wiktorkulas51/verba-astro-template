@@ -1,0 +1,44 @@
+{
+  "seo": {
+    "title": "Student stories | Verba language school, Olsztyn",
+    "description": "Meet Verba students and their stories."
+  },
+  "label": "Stories",
+  "heroImage": {
+    "src": "/images/demo/verba-hero.webp",
+    "alt": "Students at a table"
+  },
+  "tagline": "Stories",
+  "title": "Every conversation has a beginning",
+  "lead": "Different goals, one beginning: the first conversation in class.",
+  "sections": [
+    {
+      "heading": "From A2 to B2",
+      "body": "Marta started with short emails to clients. Two years later she runs meetings at work in English.",
+      "image": {
+        "src": "/images/demo/verba-business.webp",
+        "alt": "A teacher and adults during a lesson"
+      }
+    },
+    {
+      "heading": "Before the exam",
+      "body": "Anna practised with papers from recent years and sat a mock exam in March. She walked into her school exam calmer.",
+      "image": {
+        "src": "/images/demo/verba-teen.webp",
+        "alt": "Teenagers and a teacher with their books"
+      }
+    },
+    {
+      "heading": "First conversations",
+      "body": "Piotr is learning German from scratch. On trips he orders, asks for directions and chats with his hosts.",
+      "image": {
+        "src": "/images/demo/verba-adults.webp",
+        "alt": "Adults talking in a small group"
+      }
+    }
+  ],
+  "cta": {
+    "label": "Contact us",
+    "href": "/contact/"
+  }
+}

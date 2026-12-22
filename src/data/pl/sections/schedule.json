@@ -1,0 +1,144 @@
+{
+  "title": "Grupy startujące w lutym",
+  "titleAccent": "lutym",
+  "description": "Semestr letni zaczyna się 15 lutego 2027. Wybierz dzień, który Ci pasuje, a pokażemy grupy z wolnymi miejscami.",
+  "filterLabel": "Dzień zajęć",
+  "allLabel": "Wszystkie",
+  "columns": {
+    "language": "Język",
+    "level": "Poziom",
+    "when": "Termin",
+    "start": "Start",
+    "places": "Wolne miejsca",
+    "price": "Semestr"
+  },
+  "placesUnit": "z 8",
+  "enrol": "Zapisz się",
+  "enrolHref": "/contact/",
+  "message": "Dzień dobry, chcę zapisać się do grupy {language} {level}, {when}.",
+  "empty": "Tego dnia nie startuje żadna grupa. Wybierz inny dzień albo zapytaj o zajęcia indywidualne.",
+  "days": [
+    {
+      "value": 1,
+      "label": "Pon"
+    },
+    {
+      "value": 2,
+      "label": "Wt"
+    },
+    {
+      "value": 3,
+      "label": "Śr"
+    },
+    {
+      "value": 4,
+      "label": "Czw"
+    },
+    {
+      "value": 5,
+      "label": "Pt"
+    }
+  ],
+  "groups": [
+    {
+      "language": "EN",
+      "level": "A1",
+      "weekday": 2,
+      "day": "wtorek",
+      "time": "17:00",
+      "start": "16.02",
+      "places": 4,
+      "price": "990 zł"
+    },
+    {
+      "language": "EN",
+      "level": "A2",
+      "weekday": 1,
+      "day": "poniedziałek",
+      "time": "17:00",
+      "start": "15.02",
+      "places": 3,
+      "price": "990 zł"
+    },
+    {
+      "language": "EN",
+      "level": "B1",
+      "weekday": 4,
+      "day": "czwartek",
+      "time": "17:30",
+      "start": "18.02",
+      "places": 2,
+      "price": "1090 zł"
+    },
+    {
+      "language": "EN",
+      "level": "B2",
+      "weekday": 3,
+      "day": "środa",
+      "time": "18:30",
+      "start": "17.02",
+      "places": 4,
+      "price": "1090 zł"
+    },
+    {
+      "language": "EN",
+      "level": "C1",
+      "weekday": 5,
+      "day": "piątek",
+      "time": "18:30",
+      "start": "19.02",
+      "places": 5,
+      "price": "1190 zł"
+    },
+    {
+      "language": "DE",
+      "level": "A1",
+      "weekday": 2,
+      "day": "wtorek",
+      "time": "17:00",
+      "start": "16.02",
+      "places": 3,
+      "price": "990 zł"
+    },
+    {
+      "language": "DE",
+      "level": "B1",
+      "weekday": 3,
+      "day": "środa",
+      "time": "17:00",
+      "start": "17.02",
+      "places": 2,
+      "price": "1090 zł"
+    },
+    {
+      "language": "ES",
+      "level": "A1",
+      "weekday": 4,
+      "day": "czwartek",
+      "time": "18:00",
+      "start": "18.02",
+      "places": 5,
+      "price": "990 zł"
+    },
+    {
+      "language": "IT",
+      "level": "A2",
+      "weekday": 5,
+      "day": "piątek",
+      "time": "17:00",
+      "start": "19.02",
+      "places": 4,
+      "price": "990 zł"
+    },
+    {
+      "language": "PL",
+      "level": "A1",
+      "weekday": 1,
+      "day": "poniedziałek",
+      "time": "18:00",
+      "start": "15.02",
+      "places": 3,
+      "price": "990 zł"
+    }
+  ]
+}

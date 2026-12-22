@@ -1,0 +1,28 @@
+{
+  "title": "Stories from our students",
+  "titleAccent": "students",
+  "rating": {
+    "score": "4.9",
+    "label": "student rating"
+  },
+  "items": [
+    {
+      "quote": "Two evenings a week for two years. Last month I ran a client call in English without preparing the sentences in my head first.",
+      "author": "Marta",
+      "role": "English, evening group",
+      "progress": { "from": "A2", "to": "B2", "label": "in 2 years" }
+    },
+    {
+      "quote": "My daughter stopped being afraid of speaking tasks. The mock exam in March showed her exactly what the real one would feel like.",
+      "author": "Anna",
+      "role": "parent of a year 8 student",
+      "progress": { "from": "A2", "to": "B1", "label": "in 1 year" }
+    },
+    {
+      "quote": "With six people in the group there is no hiding at the back. After a semester I finally ordered dinner in Berlin in German.",
+      "author": "Piotr",
+      "role": "German, adults",
+      "progress": { "from": "A1", "to": "A2", "label": "in 1 semester" }
+    }
+  ]
+}

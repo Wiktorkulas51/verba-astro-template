@@ -1,0 +1,21 @@
+{
+  "title": "Wyniki rocznika 2026",
+  "description": "Liczymy wszystkich naszych kursantów, którzy podeszli do egzaminu, nie tylko najlepszych.",
+  "items": [
+    {
+      "value": "86%",
+      "label": "średni wynik z angielskiego na egzaminie ósmoklasisty",
+      "detail": "42 uczniów, średnia w województwie 66%"
+    },
+    {
+      "value": "84%",
+      "label": "średni wynik matury rozszerzonej z angielskiego",
+      "detail": "27 maturzystów, 9 z wynikiem powyżej 95%"
+    },
+    {
+      "value": "24",
+      "label": "zdane certyfikaty Cambridge i Goethe",
+      "detail": "FCE, CAE i Goethe B1 do C1, bez ani jednej oblanej sesji"
+    }
+  ]
+}

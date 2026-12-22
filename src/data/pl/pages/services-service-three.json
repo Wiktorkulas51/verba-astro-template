@@ -1,0 +1,33 @@
+{
+  "seo": {
+    "title": "Kursy językowe dla dorosłych w Olsztynie | Verba",
+    "description": "Małe grupy na poziomach A1 do C1, od 990 zł za semestr."
+  },
+  "label": "Kursy dla dorosłych",
+  "heroImage": {
+    "src": "/images/demo/verba-corporate-group.webp",
+    "alt": "Kursy dla dorosłych",
+    "note": "Małe grupy"
+  },
+  "tagline": "Kursy",
+  "title": "Kursy dla dorosłych",
+  "lead": "Małe grupy na poziomach A1 do C1, od 990 zł za semestr.",
+  "sections": [
+    {
+      "heading": "Program",
+      "body": "Język do pracy, na wyjazd albo do certyfikatu, na poziomach od A1 do C1. Na każdych zajęciach najwięcej czasu ma rozmowa."
+    },
+    {
+      "heading": "Rytm zajęć",
+      "body": "Wieczorne grupy do 8 osób, 30 spotkań po 90 minut w semestrze. Do wyboru angielski, niemiecki, hiszpański, włoski i polski dla obcokrajowców."
+    },
+    {
+      "heading": "Cena",
+      "body": "Od 990 zł za semestr, czyli około 33 zł za lekcję. Podręcznik ustalamy przed zapisem."
+    }
+  ],
+  "cta": {
+    "label": "Skontaktuj się",
+    "href": "/contact/"
+  }
+}

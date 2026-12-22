@@ -1,0 +1,97 @@
+{
+  "about": "Szkoła językowa w Olsztynie. Uczymy w małych grupach i wspieramy rozmowę od pierwszych zajęć.",
+  "contactTitle": "Kontakt",
+  "copyrightText": "Wszelkie prawa zastrzeżone.",
+  "attribution": {
+    "label": "Stworzone przez WebScale",
+    "href": "https://webscale.pl/",
+    "prefix": "Stworzone przez",
+    "linkLabel": "WebScale"
+  },
+  "aria": {
+    "quickNav": "Szybkie linki i dokumenty",
+    "legalDocs": "Dokumenty prawne"
+  },
+  "columns": [
+    {
+      "title": "Kursy",
+      "links": [
+        {
+          "label": "Dzieci",
+          "href": "/services/courses-for-children/"
+        },
+        {
+          "label": "Młodzież i egzaminy",
+          "href": "/services/teens-and-exams/"
+        },
+        {
+          "label": "Dorośli",
+          "href": "/services/courses-for-adults/"
+        }
+      ]
+    },
+    {
+      "title": "Verba",
+      "links": [
+        {
+          "label": "O nas",
+          "href": "/about/"
+        },
+        {
+          "label": "Historie",
+          "href": "/work/"
+        },
+        {
+          "label": "Kontakt",
+          "href": "/contact/"
+        }
+      ]
+    },
+    {
+      "title": "Prawne",
+      "links": [
+        {
+          "label": "Polityka prywatności",
+          "href": "/privacy-policy/"
+        },
+        {
+          "label": "Regulamin",
+          "href": "/terms/"
+        },
+        {
+          "label": "Polityka cookies",
+          "href": "/cookies/"
+        }
+      ]
+    }
+  ],
+  "legal": [
+    {
+      "label": "Polityka prywatności",
+      "href": "/privacy-policy/"
+    },
+    {
+      "label": "Regulamin",
+      "href": "/terms/"
+    },
+    {
+      "label": "Polityka cookies",
+      "href": "/cookies/"
+    }
+  ],
+  "newsletter": {
+    "title": "Bądź z nami w kontakcie",
+    "description": "Krótkie wiadomości od nas kilka razy w roku. Bez spamu.",
+    "placeholder": "Twój adres e-mail",
+    "consent": "Akceptuję politykę prywatności."
+  },
+  "promo": {
+    "tagline": "Verba",
+    "title": "Gotowi na rozmowę?",
+    "description": "Znajdź kurs dopasowany do siebie.",
+    "ctaLabel": "Napisz do nas",
+    "ctaHref": "/contact/",
+    "imageSrc": "/images/demo/verba-room-2.webp",
+    "imageAlt": "Sala z tablicą i stołem"
+  }
+}

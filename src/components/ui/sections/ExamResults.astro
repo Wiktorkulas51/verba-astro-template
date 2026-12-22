@@ -1,0 +1,47 @@
+---
+// Why: parents of exam students want numbers from last year, not promises. Each figure carries
+// the size of the cohort so it reads as a fact, not a slogan.
+import Text from '@components/ui/atoms/Text.astro';
+import Container from '@components/ui/layout/Container.astro';
+import Section from '@components/ui/layout/Section.astro';
+import MarkerHeading from '@components/ui/molecules/MarkerHeading.astro';
+import { getContent } from '@data';
+import { getLocale } from '@/i18n/config';
+const { results } = getContent(getLocale(Astro));
+---
+
+<Section class="exam-results">
+  <Container>
+    <div class="grid gap-10 lg:grid-cols-[minmax(0,0.8fr)_minmax(0,2fr)] lg:gap-16">
+      <div class="grid content-start gap-4">
+        <MarkerHeading title={results.title} accent={results.titleAccent} />
+        <Text variant="body" class="text-on-surface-variant">{results.description}</Text>
+      </div>
+      <dl class="m-0 grid gap-8 sm:grid-cols-3 sm:gap-0">
+        {results.items.map((item) => (
+          <div class="exam-results__item grid content-start gap-3 sm:px-6">
+            <dt class="order-2 text-base font-semibold text-pretty">{item.label}</dt>
+            <dd class="exam-results__value order-1 m-0 font-heading">{item.value}</dd>
+            <dd class="order-3 m-0 text-[0.9375rem] text-on-surface-variant text-pretty">{item.detail}</dd>
+          </div>
+        ))}
+      </dl>
+    </div>
+  </Container>
+</Section>
+
+<style is:global>
+  .exam-results__item { border-top: 1px solid var(--color-outline-variant); padding-top: 1.25rem; }
+  @media (min-width: 40rem) {
+    .exam-results__item { border-top: 0; border-left: 1px solid var(--color-outline-variant); padding-top: 0; }
+  }
+  .exam-results__value {
+    justify-self: start;
+    font-size: clamp(3.25rem, 2.5rem + 3vw, 5rem);
+    font-weight: 800;
+    line-height: 0.95;
+    letter-spacing: -0.04em;
+    background-image: linear-gradient(transparent 62%, var(--color-brand-accent) 62%, var(--color-brand-accent) 90%, transparent 90%);
+    padding: 0 0.06em;
+  }
+</style>

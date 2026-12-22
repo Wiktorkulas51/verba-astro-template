@@ -1,0 +1,63 @@
+---
+// Why: each teacher greets the visitor in the language they teach, which says more about the
+// lessons than a list of degrees. The translation and one concrete credential sit underneath.
+import Text from '@components/ui/atoms/Text.astro';
+import ImageSlot from '@components/ui/atoms/ImageSlot.astro';
+import Container from '@components/ui/layout/Container.astro';
+import Section from '@components/ui/layout/Section.astro';
+import MarkerHeading from '@components/ui/molecules/MarkerHeading.astro';
+import { getContent } from '@data';
+import { getLocale } from '@/i18n/config';
+const { teachers } = getContent(getLocale(Astro));
+---
+
+<Section class="teacher-voices">
+  <Container>
+    <div class="mx-auto mb-12 grid max-w-[44rem] justify-items-center gap-4 text-center">
+      <MarkerHeading title={teachers.title} accent={teachers.titleAccent} />
+      <Text variant="lead" class="text-on-surface-variant">{teachers.description}</Text>
+    </div>
+  </Container>
+  <Container width="frame">
+    <ul class="teacher-voices__track m-0 flex snap-x snap-mandatory list-none gap-4 overflow-x-auto p-0 pb-3 xl:grid xl:grid-cols-5 xl:overflow-visible" tabindex="0" aria-label={teachers.title}>
+      {teachers.items.map((person) => (
+        <li class="teacher-voices__item grid shrink-0 snap-start content-start gap-4">
+          <ImageSlot class="teacher-voices__media aspect-[4/5] rounded-[1.25rem]" {...person.image}>
+            <span class="absolute top-3 left-3 rounded-[0.55rem] bg-tertiary px-2.5 py-1 text-sm font-extrabold tracking-wide text-on-tertiary">{person.language}</span>
+          </ImageSlot>
+          <div class="grid gap-1.5 px-1">
+            <p class="teacher-voices__quote m-0" lang={person.language.toLowerCase()}>{person.quote}</p>
+            {person.quoteTranslation !== person.quote && <p class="m-0 text-sm text-on-surface-variant">{person.quoteTranslation}</p>}
+            <p class="m-0 mt-2 font-heading text-lg font-extrabold">{person.name}</p>
+            <p class="m-0 text-[0.9375rem] font-semibold">{person.languageName}</p>
+            <p class="m-0 text-[0.9375rem] text-on-surface-variant text-pretty">{person.note}</p>
+          </div>
+        </li>
+      ))}
+    </ul>
+  </Container>
+</Section>
+
+<style is:global>
+  .teacher-voices__item { width: clamp(15rem, 12rem + 12vw, 19rem); }
+  @media (min-width: 80rem) { .teacher-voices__item { width: auto; } }
+  .teacher-voices__track {
+    padding-inline: var(--frame-inset, 0.75rem);
+    scroll-padding-inline: var(--frame-inset, 0.75rem);
+    scrollbar-width: thin;
+    scrollbar-color: var(--color-outline) transparent;
+    overscroll-behavior-x: contain;
+  }
+  .teacher-voices__track:focus-visible { outline: 2px solid var(--color-brand-primary); outline-offset: 4px; }
+  .teacher-voices__quote {
+    font-family: var(--font-serif);
+    font-style: italic;
+    font-size: 1.5rem;
+    line-height: 1.15;
+  }
+  .teacher-voices__media img { transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1); }
+  .teacher-voices__item:hover .teacher-voices__media img { transform: scale(1.04); }
+  @media (prefers-reduced-motion: reduce) {
+    .teacher-voices__media img { transition: none; }
+  }
+</style>

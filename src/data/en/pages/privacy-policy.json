@@ -1,0 +1,36 @@
+{
+  "seo": {
+    "title": "Privacy Policy | Verba language school",
+    "description": "The form validates data in your browser and does not send it to the school."
+  },
+  "label": "Privacy",
+  "tagline": "Legal",
+  "title": "Privacy policy",
+  "lead": "What personal data we handle when you contact us, and why.",
+  "sections": [
+    {
+      "heading": "Data controller",
+      "body": "The data controller is Verba Szkoła Języków Obcych, ul. Stare Miasto 12, 10-026 Olsztyn. For questions about personal data, write to kontakt@verba-olsztyn.pl or call +48 89 527 14 63."
+    },
+    {
+      "heading": "What data we process",
+      "body": "Your name, phone number or email address, and the message you share when you contact us."
+    },
+    {
+      "heading": "Why we use it",
+      "body": "We answer questions, enrol students and keep up correspondence. We do not sell data or send marketing without consent."
+    },
+    {
+      "heading": "How long we keep it",
+      "body": "For as long as the correspondence or our work together lasts. Billing documents are kept for the period required by law."
+    },
+    {
+      "heading": "Your rights",
+      "body": "You can ask for access to your data, for it to be corrected or deleted, or for its processing to be restricted. You can also lodge a complaint with the Polish data protection authority (UODO)."
+    },
+    {
+      "heading": "Cookies",
+      "body": "The site stores your choice from the consent banner on your device. The cookie policy explains the details."
+    }
+  ]
+}

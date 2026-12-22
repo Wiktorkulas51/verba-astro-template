@@ -1,0 +1,27 @@
+{
+  "title": "Zanim przyjdziesz na pierwszą lekcję",
+  "description": "O to najczęściej pytacie w sekretariacie przed zapisem.",
+  "items": [
+    {
+      "question": "Muszę znać swój poziom przed zapisem?",
+      "answer": "Nie. Zrób dwuminutowy test na tej stronie albo porozmawiaj z lektorem przez dziesięć minut przed pierwszymi zajęciami. Jeśli grupa okaże się za łatwa albo za trudna, przeniesiemy Cię."
+    },
+    {
+      "question": "Ile osób jest w grupie?",
+      "answer": "Do 8. Każdy mówi na każdych zajęciach, a lektor wie, nad czym pracuje każda osoba."
+    },
+    {
+      "question": "Co, jeśli opuszczę zajęcia?",
+      "answer": "Materiały i zadanie dostaniesz e-mailem. Jeśli równoległa grupa na Twoim poziomie ma w tym tygodniu wolne miejsce, możesz przyjść na jej zajęcia."
+    },
+    {
+      "question": "Czy za semestr można zapłacić w ratach?",
+      "answer": "Tak. Cenę semestru można rozłożyć na trzy raty bez dopłat."
+    },
+    {
+      "question": "Mogę zmienić grupę w trakcie semestru?",
+      "answer": "Tak. W pierwszych dwóch tygodniach przeniesiemy Cię bez opłat, jeśli poziom albo termin nie pasuje."
+    }
+  ],
+  "link": { "label": "Zapytaj w sekretariacie", "href": "/contact/" }
+}

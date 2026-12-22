@@ -1,0 +1,27 @@
+{
+  "title": "Before the first lesson",
+  "description": "What people ask the front desk most often before they sign up.",
+  "items": [
+    {
+      "question": "Do I need to know my level before I sign up?",
+      "answer": "No. Take the two-minute test on this page or talk to a teacher for ten minutes before your first lesson. If the group turns out to be too easy or too hard, we move you."
+    },
+    {
+      "question": "How many people are in a group?",
+      "answer": "Up to 8. Everyone speaks in every lesson, and the teacher knows what each person is working on."
+    },
+    {
+      "question": "What happens if I miss a lesson?",
+      "answer": "You get the materials and the homework by email. If a parallel group at your level has a free place that week, you can join it instead."
+    },
+    {
+      "question": "Can I pay for the semester in instalments?",
+      "answer": "Yes. The semester price can be split into three instalments at no extra cost."
+    },
+    {
+      "question": "Can I change my group during the semester?",
+      "answer": "Yes. In the first two weeks we move you free of charge if the level or the time does not suit you."
+    }
+  ],
+  "link": { "label": "Ask the front desk", "href": "/contact/" }
+}

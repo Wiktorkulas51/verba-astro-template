@@ -1,0 +1,23 @@
+{
+  "fullName": "Verba Szkoła Języków Obcych",
+  "name": "Verba",
+  "branding": {
+    "icon": "leaf",
+    "font": "Manrope",
+    "tagline": "Languages for everyday life",
+    "logoImage": "/assets/brand/logo.svg",
+    "favicon": "/favicon.svg",
+    "logoSuffix": "Logo"
+  },
+  "tagline": "Languages for everyday life",
+  "email": "kontakt@verba-olsztyn.pl",
+  "phone": "+48 89 527 14 63",
+  "address": "ul. Stare Miasto 12",
+  "zipCode": "10-026",
+  "city": "Olsztyn",
+  "hours": "Monday to Friday, 9:00 to 18:00",
+  "socials": {
+    "instagram": "https://instagram.com/",
+    "linkedin": "https://linkedin.com/"
+  }
+}

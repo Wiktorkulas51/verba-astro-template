@@ -1,0 +1,24 @@
+{
+  "seo": {
+    "title": "Cookie Policy | Verba language school",
+    "description": "This site stores your cookie preference on your device."
+  },
+  "label": "Cookies",
+  "tagline": "Legal",
+  "title": "Cookie policy",
+  "lead": "What this site stores on your device and how to change it.",
+  "sections": [
+    {
+      "heading": "Strictly necessary",
+      "body": "The site stores your choice from the consent banner in your browser. Without it, the banner would appear on every visit."
+    },
+    {
+      "heading": "Analytics and marketing",
+      "body": "We do not use analytics or marketing cookies."
+    },
+    {
+      "heading": "Changing your choice",
+      "body": "You can clear the saved choice in your browser settings. The banner will ask again on your next visit."
+    }
+  ]
+}

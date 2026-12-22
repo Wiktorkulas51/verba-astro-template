@@ -1,0 +1,84 @@
+---
+import Layout from '@layouts/Layout.astro';
+import Heading from '@components/ui/atoms/Heading.astro';
+import Text from '@components/ui/atoms/Text.astro';
+import ImageSlot from '@components/ui/atoms/ImageSlot.astro';
+import Container from '@components/ui/layout/Container.astro';
+import Section from '@components/ui/layout/Section.astro';
+import PageHero from '@components/ui/molecules/PageHero.astro';
+import TestimonialCards from '@components/ui/sections/TestimonialCards.astro';
+import CtaPanel from '@components/ui/sections/CtaPanel.astro';
+import { getContent } from '@data';
+import { getLocale } from '@/i18n/config';
+
+const locale = getLocale(Astro);
+const { workPage } = getContent(locale);
+
+---
+
+<Layout title={workPage.seo.title} description={workPage.seo.description}>
+  <PageHero
+    variant="banner"
+    title={workPage.title}
+    pageLabel={workPage.label}
+    description={workPage.lead}
+    image={{ src: workPage.heroImage?.src, alt: workPage.heroImage?.alt ?? '' }}
+    imagePlaceholder={locale === 'pl' ? 'Wnętrza szkoły w Olsztynie.' : 'The school interior in Olsztyn.'}
+  />
+  <Section>
+    <Container>
+      <ul class="work-gallery">
+        {workPage.sections.map((project) => (
+          <li class="work-gallery__item">
+            <ImageSlot
+              class="work-gallery__media"
+              src={project.image?.src}
+              alt={project.image?.alt ?? project.heading}
+              placeholder={locale === 'pl' ? `Przykład realizacji: ${project.heading.toLowerCase()}.` : `Example of our work: ${project.heading.toLowerCase()}.`}
+            />
+            <div class="work-gallery__body">
+              <Heading level={2} variant="feature-title">{project.heading}</Heading>
+              <Text variant="body" class="ui-text-on-light-subtle">{project.body}</Text>
+            </div>
+          </li>
+        ))}
+      </ul>
+    </Container>
+  </Section>
+  <TestimonialCards />
+  <CtaPanel action={workPage.cta} />
+</Layout>
+
+<style is:global>
+  .work-gallery {
+    display: grid;
+    gap: 1rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  .work-gallery__item {
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+    padding: 0.75rem 0.75rem 1.5rem;
+    border-radius: var(--ui-radius-xl);
+    background: var(--color-surface);
+    box-shadow: var(--ui-elevation-soft);
+  }
+  .work-gallery__media {
+    aspect-ratio: 4 / 3;
+    border-radius: var(--ui-radius-lg);
+  }
+  .work-gallery__body {
+    display: grid;
+    gap: 0.6rem;
+    padding: 0 0.75rem;
+  }
+  @media (min-width: 48rem) {
+    .work-gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    /* Pierwsza realizacja na całą szerokość, żeby galeria miała wyraźny początek. */
+    .work-gallery__item:first-child { grid-column: 1 / -1; }
+    .work-gallery__item:first-child .work-gallery__media { aspect-ratio: 16 / 7; }
+  }
+</style>

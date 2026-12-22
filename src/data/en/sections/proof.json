@@ -1,0 +1,23 @@
+{
+  "title": "Close to people and their goals",
+  "description": "At Verba we teach languages in Olsztyn, in small groups around a shared table.",
+  "image": {
+    "alt": "Bright language classroom",
+    "placeholder": "Bright classroom with a long table and chairs",
+    "src": "/images/demo/verba-room-1.webp"
+  },
+  "stats": [
+    {
+      "value": "8",
+      "label": "people per group"
+    },
+    {
+      "value": "5",
+      "label": "languages"
+    },
+    {
+      "value": "2",
+      "label": "sessions per week"
+    }
+  ]
+}

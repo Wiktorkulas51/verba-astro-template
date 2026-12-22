@@ -1,0 +1,24 @@
+{
+  "seo": {
+    "title": "Polityka cookies | Verba, szkoła językowa",
+    "description": "Ta strona zapisuje wybór dotyczący cookies na urządzeniu."
+  },
+  "label": "Cookies",
+  "tagline": "Prawne",
+  "title": "Polityka cookies",
+  "lead": "Co strona zapisuje na Twoim urządzeniu i jak to zmienić.",
+  "sections": [
+    {
+      "heading": "Niezbędne",
+      "body": "Strona zapisuje w pamięci przeglądarki Twój wybór z banera zgody. Bez tego zapisu baner pojawiałby się przy każdej wizycie."
+    },
+    {
+      "heading": "Analityka i marketing",
+      "body": "Nie używamy plików analitycznych ani marketingowych."
+    },
+    {
+      "heading": "Zmiana ustawień",
+      "body": "Zapisany wybór usuniesz w ustawieniach przeglądarki. Przy następnej wizycie baner zapyta o zgodę ponownie."
+    }
+  ]
+}

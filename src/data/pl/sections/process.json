@@ -1,0 +1,18 @@
+{
+  "title": "Trzy kroki do Twojej grupy",
+  "description": "Poznaj poziom, wybierz termin i zacznij mówić.",
+  "steps": [
+    {
+      "title": "Poznaj poziom",
+      "description": "Porozmawiaj z nami o swoich potrzebach."
+    },
+    {
+      "title": "Wybierz grupę",
+      "description": "Dobierzemy poziom i termin zajęć."
+    },
+    {
+      "title": "Zacznij naukę",
+      "description": "Spotykaj się z lektorem i ćwicz w małej grupie."
+    }
+  ]
+}

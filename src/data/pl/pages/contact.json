@@ -1,0 +1,31 @@
+{
+  "seo": {
+    "title": "Kontakt | Verba, szkoła językowa w Olsztynie",
+    "description": "Napisz krótką wiadomość albo zadzwoń. Odpowiadamy w ciągu jednego dnia roboczego."
+  },
+  "label": "Kontakt",
+  "heroImage": {
+    "src": "/images/demo/verba-room-2.webp",
+    "alt": "Sala językowa"
+  },
+  "contactCard": {
+    "title": "Porozmawiaj z nami",
+    "phone": "Telefon",
+    "email": "E-mail",
+    "hours": "Godziny otwarcia",
+    "address": "Adres"
+  },
+  "tagline": "Kontakt",
+  "title": "Porozmawiajmy o Twoim kursie",
+  "lead": "Napisz, jaki język Cię interesuje i kiedy masz czas.",
+  "sections": [
+    {
+      "heading": "Co napisać",
+      "body": "Podaj język, wiek kursanta i preferowane dni."
+    },
+    {
+      "heading": "Co dalej",
+      "body": "Pomożemy wybrać poziom oraz termin grupy."
+    }
+  ]
+}

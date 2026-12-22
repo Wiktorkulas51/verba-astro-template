@@ -1,0 +1,159 @@
+---
+// Why: adults choose a group by the evening they are free, so the semester timetable is a table
+// with a weekday filter. Each row links to the contact form with the group already filled in.
+import Text from '@components/ui/atoms/Text.astro';
+import Container from '@components/ui/layout/Container.astro';
+import Section from '@components/ui/layout/Section.astro';
+import MarkerHeading from '@components/ui/molecules/MarkerHeading.astro';
+import { getContent } from '@data';
+import { getLocale } from '@/i18n/config';
+const { schedule } = getContent(getLocale(Astro));
+
+const enrolHref = (group: (typeof schedule.groups)[number]) => {
+  const when = `${group.day} ${group.time}`;
+  const message = schedule.message.replace('{language}', group.language).replace('{level}', group.level).replace('{when}', when);
+  return `${schedule.enrolHref}?message=${encodeURIComponent(message)}`;
+};
+---
+
+<Section class="group-schedule">
+  <Container>
+    <div class="mx-auto mb-10 grid max-w-[44rem] justify-items-center gap-4 text-center">
+      <MarkerHeading title={schedule.title} accent={schedule.titleAccent} />
+      <Text variant="lead" class="text-on-surface-variant">{schedule.description}</Text>
+    </div>
+
+    <div data-schedule>
+      <div class="mb-6 flex flex-wrap items-center justify-center gap-2" role="group" aria-label={schedule.filterLabel}>
+        <button type="button" class="group-schedule__filter" data-day="all" aria-pressed="true">{schedule.allLabel}</button>
+        {schedule.days.map((day) => (
+          <button type="button" class="group-schedule__filter" data-day={day.value} aria-pressed="false">{day.label}</button>
+        ))}
+      </div>
+
+      <div class="overflow-hidden rounded-[1.25rem] border border-outline-variant bg-surface">
+        <table class="group-schedule__table w-full border-collapse text-left">
+          <thead class="max-md:sr-only">
+            <tr class="bg-surface-container-low text-sm text-on-surface-variant">
+              <th scope="col" class="px-5 py-3.5 font-semibold">{schedule.columns.language}</th>
+              <th scope="col" class="px-5 py-3.5 font-semibold">{schedule.columns.level}</th>
+              <th scope="col" class="px-5 py-3.5 font-semibold">{schedule.columns.when}</th>
+              <th scope="col" class="px-5 py-3.5 font-semibold">{schedule.columns.start}</th>
+              <th scope="col" class="px-5 py-3.5 font-semibold">{schedule.columns.places}</th>
+              <th scope="col" class="px-5 py-3.5 font-semibold">{schedule.columns.price}</th>
+              <td class="px-5 py-3.5"></td>
+            </tr>
+          </thead>
+          <tbody>
+            {schedule.groups.map((group) => (
+              <tr class="group-schedule__row" data-weekday={group.weekday}>
+                <th scope="row" class="px-5 py-4 font-heading text-lg font-extrabold">{group.language}</th>
+                <td class="px-5 py-4" data-label={schedule.columns.level}><span class="group-schedule__level">{group.level}</span></td>
+                <td class="px-5 py-4 font-semibold" data-label={schedule.columns.when}>{group.day}, {group.time}</td>
+                <td class="px-5 py-4 tabular-nums" data-label={schedule.columns.start}>{group.start}</td>
+                <td class="px-5 py-4" data-label={schedule.columns.places}><strong class:list={[group.places <= 2 && 'group-schedule__places--last']}>{group.places}</strong> {schedule.placesUnit}</td>
+                <td class="px-5 py-4 whitespace-nowrap tabular-nums" data-label={schedule.columns.price}>{group.price}</td>
+                <td class="px-5 py-4 text-right">
+                  <a href={enrolHref(group)} class="group-schedule__enrol">{schedule.enrol}</a>
+                </td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+        <p class="m-0 px-5 py-8 text-center text-on-surface-variant" data-schedule-empty hidden>{schedule.empty}</p>
+      </div>
+    </div>
+  </Container>
+</Section>
+
+<script>
+  // Delegated once, so the filter keeps working after ClientRouter page swaps.
+  document.addEventListener('click', (event) => {
+    const button = (event.target as HTMLElement).closest<HTMLButtonElement>('[data-schedule] [data-day]');
+    const root = button?.closest<HTMLElement>('[data-schedule]');
+    if (!button || !root) return;
+    const day = button.dataset.day;
+    root.querySelectorAll<HTMLButtonElement>('[data-day]').forEach((item) => item.setAttribute('aria-pressed', String(item === button)));
+    let visible = 0;
+    root.querySelectorAll<HTMLElement>('[data-weekday]').forEach((row) => {
+      const show = day === 'all' || row.dataset.weekday === day;
+      row.hidden = !show;
+      if (show) visible += 1;
+    });
+    const empty = root.querySelector<HTMLElement>('[data-schedule-empty]');
+    if (empty) empty.hidden = visible > 0;
+  });
+</script>
+
+<style is:global>
+  .group-schedule__filter {
+    min-height: 2.75rem;
+    padding: 0 1.1rem;
+    border: 1px solid var(--color-outline-variant);
+    border-radius: 0.75rem;
+    background: var(--color-surface);
+    color: var(--ui-text-on-light);
+    font: inherit;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background-color 0.25s ease, border-color 0.25s ease, color 0.25s ease;
+  }
+  .group-schedule__filter:hover { border-color: var(--color-brand-primary); }
+  .group-schedule__filter[aria-pressed='true'] {
+    background: var(--color-brand-primary);
+    border-color: var(--color-brand-primary);
+    color: var(--color-on-primary);
+  }
+  .group-schedule__filter:focus-visible { outline: 2px solid var(--color-brand-primary); outline-offset: 2px; }
+  .group-schedule__row { border-top: 1px solid var(--color-outline-variant); transition: background-color 0.2s ease; }
+  .group-schedule__row:hover { background: var(--color-tertiary-container); }
+  .group-schedule__level {
+    padding: 0.15rem 0.5rem;
+    border-radius: 0.4rem;
+    background: var(--color-brand-accent);
+    color: var(--color-brand-primary);
+    font-weight: 800;
+  }
+  .group-schedule__enrol {
+    display: inline-flex;
+    align-items: center;
+    min-height: 2.5rem;
+    padding: 0 1rem;
+    border-radius: 0.7rem;
+    background: var(--color-brand-primary);
+    color: var(--color-on-primary);
+    font-weight: 700;
+    text-decoration: none;
+    white-space: nowrap;
+    transition: background-color 0.25s ease, color 0.25s ease;
+  }
+  .group-schedule__enrol:hover,
+  .group-schedule__enrol:focus-visible { background: var(--color-brand-accent); color: var(--color-brand-primary); }
+
+  /* Why: with two places or fewer the number gets the marker stroke, so scarce groups stand out in the timetable. */
+  .group-schedule__places--last {
+    padding: 0 0.3rem;
+    border-radius: 0.3rem;
+    background: var(--color-brand-accent);
+    color: var(--color-brand-primary);
+  }
+
+  /* Why: ten five-line cards made the phone timetable about 1600 px long. Each group is now two lines:
+     language, level, day and the button, then start, places and price in small print. */
+  @media (max-width: 47.99rem) {
+    .group-schedule__table, .group-schedule__table tbody { display: block; }
+    .group-schedule__row { display: flex; flex-wrap: wrap; align-items: center; gap: 0.3rem 0.6rem; padding: 0.85rem 1rem; }
+    .group-schedule__row[hidden] { display: none; }
+    .group-schedule__row > * { padding: 0; }
+    .group-schedule__row > th { min-width: 1.6rem; font-size: 1rem; }
+    .group-schedule__row > td:nth-of-type(2) { flex: 1; min-width: 0; }
+    .group-schedule__row > td:last-child { order: 1; text-align: right; }
+    .group-schedule__row::after { content: ''; order: 2; flex-basis: 100%; }
+    .group-schedule__row > td:nth-of-type(n + 3):not(:last-child) { order: 3; font-size: 0.875rem; color: var(--color-on-surface-variant); }
+    .group-schedule__row > td:nth-of-type(3)::before { content: attr(data-label) ' '; }
+    .group-schedule__row > td:nth-of-type(4)::before { content: '· ' attr(data-label) ' '; }
+    .group-schedule__row > td:nth-of-type(5)::before { content: '· '; }
+    .group-schedule__row > td:nth-of-type(n + 3) strong:not(.group-schedule__places--last) { color: var(--ui-text-on-light); }
+    .group-schedule__enrol { min-height: 2.25rem; padding: 0 0.85rem; font-size: 0.875rem; }
+  }
+</style>

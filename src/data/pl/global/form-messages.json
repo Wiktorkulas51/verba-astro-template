@@ -1,0 +1,66 @@
+{
+  "submitLabel": "Wyślij wiadomość",
+  "submittingLabel": "Wysyłanie...",
+  "loadingTitle": "Wysyłamy Twoją wiadomość",
+  "loadingMessage": "Poczekaj chwilę, formularz jest właśnie wysyłany.",
+  "successTitle": "Wiadomość wysłana",
+  "errorTitle": "Nie udało się wysłać wiadomości",
+  "resetLabel": "Wyślij kolejną wiadomość",
+  "retryLabel": "Spróbuj ponownie",
+  "successMessage": "Dziękujemy. Odezwiemy się wkrótce.",
+  "errorMessage": "Coś poszło nie tak. Spróbuj ponownie później.",
+  "networkError": "Wystąpił błąd sieci. Sprawdź połączenie i spróbuj ponownie.",
+  "privacyNote": "Wysyłając formularz, akceptujesz politykę prywatności.",
+  "privacyLinkLabel": "polityką prywatności",
+  "privacyHref": "/privacy-policy/",
+  "heading": "Napisz wiadomość",
+  "intro": "Napisz, jaki kurs Cię interesuje.",
+  "endpoint": "",
+  "demoMessage": "Formularz sprawdza dane lokalnie i nie wysyła wiadomości.",
+  "validation": {
+    "required": "Uzupełnij to pole.",
+    "email": "Wpisz poprawny adres e-mail.",
+    "invalid": "Sprawdź wartość w tym polu."
+  },
+  "serviceField": {
+    "name": "service",
+    "label": "Kurs",
+    "placeholder": "Wybierz kurs",
+    "otherOption": "Coś innego"
+  },
+  "rodoConsent": "Wyrażam zgodę na przetwarzanie moich danych w celu udzielenia odpowiedzi na moje zapytanie, zgodnie z",
+  "defaultFields": [
+    {
+      "name": "name",
+      "label": "Imię i nazwisko",
+      "type": "text",
+      "required": true,
+      "placeholder": "Jan Kowalski",
+      "autoComplete": "name"
+    },
+    {
+      "name": "phone",
+      "label": "Telefon",
+      "type": "tel",
+      "required": false,
+      "placeholder": "+48 600 123 456",
+      "autoComplete": "tel"
+    },
+    {
+      "name": "email",
+      "label": "E-mail",
+      "type": "email",
+      "required": true,
+      "placeholder": "jan@example.com",
+      "autoComplete": "email"
+    },
+    {
+      "name": "message",
+      "label": "Wiadomość",
+      "type": "textarea",
+      "required": true,
+      "placeholder": "Napisz, czego potrzebujesz i kiedy.",
+      "rows": 5
+    }
+  ]
+}

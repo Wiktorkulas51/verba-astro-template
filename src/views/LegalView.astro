@@ -1,0 +1,24 @@
+---
+import Layout from '@layouts/Layout.astro';
+import Container from '@components/ui/layout/Container.astro';
+import Section from '@components/ui/layout/Section.astro';
+import PageHero from '@components/ui/molecules/PageHero.astro';
+import ContentRows from '@components/ui/molecules/ContentRows.astro';
+import { getContent } from '@data';
+import { getLocale } from '@/i18n/config';
+
+interface Props {
+  page: 'privacyPage' | 'termsPage' | 'cookiesPage';
+}
+
+const page = getContent(getLocale(Astro))[Astro.props.page];
+---
+
+<Layout title={page.seo.title} description={page.seo.description}>
+  <PageHero variant="compact" title={page.title} pageLabel={page.label} description={page.lead} />
+  <Section>
+    <Container>
+      <ContentRows sections={page.sections} />
+    </Container>
+  </Section>
+</Layout>

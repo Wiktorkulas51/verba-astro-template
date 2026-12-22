@@ -1,0 +1,144 @@
+{
+  "title": "Groups starting in February",
+  "titleAccent": "February",
+  "description": "The spring semester starts on 15 February 2027. Pick a day that suits you and we will show groups with free places.",
+  "filterLabel": "Lesson day",
+  "allLabel": "All",
+  "columns": {
+    "language": "Language",
+    "level": "Level",
+    "when": "When",
+    "start": "Start",
+    "places": "Places left",
+    "price": "Semester"
+  },
+  "placesUnit": "of 8",
+  "enrol": "Sign up",
+  "enrolHref": "/contact/",
+  "message": "Hello, I would like to join the {language} {level} group, {when}.",
+  "empty": "No group starts on this day. Pick another day or ask about one to one lessons.",
+  "days": [
+    {
+      "value": 1,
+      "label": "Mon"
+    },
+    {
+      "value": 2,
+      "label": "Tue"
+    },
+    {
+      "value": 3,
+      "label": "Wed"
+    },
+    {
+      "value": 4,
+      "label": "Thu"
+    },
+    {
+      "value": 5,
+      "label": "Fri"
+    }
+  ],
+  "groups": [
+    {
+      "language": "EN",
+      "level": "A1",
+      "weekday": 2,
+      "day": "Tuesday",
+      "time": "17:00",
+      "start": "16.02",
+      "places": 4,
+      "price": "PLN 990"
+    },
+    {
+      "language": "EN",
+      "level": "A2",
+      "weekday": 1,
+      "day": "Monday",
+      "time": "17:00",
+      "start": "15.02",
+      "places": 3,
+      "price": "PLN 990"
+    },
+    {
+      "language": "EN",
+      "level": "B1",
+      "weekday": 4,
+      "day": "Thursday",
+      "time": "17:30",
+      "start": "18.02",
+      "places": 2,
+      "price": "PLN 1,090"
+    },
+    {
+      "language": "EN",
+      "level": "B2",
+      "weekday": 3,
+      "day": "Wednesday",
+      "time": "18:30",
+      "start": "17.02",
+      "places": 4,
+      "price": "PLN 1,090"
+    },
+    {
+      "language": "EN",
+      "level": "C1",
+      "weekday": 5,
+      "day": "Friday",
+      "time": "18:30",
+      "start": "19.02",
+      "places": 5,
+      "price": "PLN 1,190"
+    },
+    {
+      "language": "DE",
+      "level": "A1",
+      "weekday": 2,
+      "day": "Tuesday",
+      "time": "17:00",
+      "start": "16.02",
+      "places": 3,
+      "price": "PLN 990"
+    },
+    {
+      "language": "DE",
+      "level": "B1",
+      "weekday": 3,
+      "day": "Wednesday",
+      "time": "17:00",
+      "start": "17.02",
+      "places": 2,
+      "price": "PLN 1,090"
+    },
+    {
+      "language": "ES",
+      "level": "A1",
+      "weekday": 4,
+      "day": "Thursday",
+      "time": "18:00",
+      "start": "18.02",
+      "places": 5,
+      "price": "PLN 990"
+    },
+    {
+      "language": "IT",
+      "level": "A2",
+      "weekday": 5,
+      "day": "Friday",
+      "time": "17:00",
+      "start": "19.02",
+      "places": 4,
+      "price": "PLN 990"
+    },
+    {
+      "language": "PL",
+      "level": "A1",
+      "weekday": 1,
+      "day": "Monday",
+      "time": "18:00",
+      "start": "15.02",
+      "places": 3,
+      "price": "PLN 990"
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "about": "A language school in Olsztyn. We teach in small groups and encourage conversation from day one.",
+  "contactTitle": "Contact",
+  "copyrightText": "All rights reserved.",
+  "attribution": {
+    "label": "Built by WebScale",
+    "href": "https://webscale.pl/",
+    "prefix": "Created by",
+    "linkLabel": "WebScale"
+  },
+  "aria": {
+    "quickNav": "Quick links and documents",
+    "legalDocs": "Legal documents"
+  },
+  "columns": [
+    {
+      "title": "Courses",
+      "links": [
+        {
+          "label": "Children",
+          "href": "/services/courses-for-children/"
+        },
+        {
+          "label": "Teens and exams",
+          "href": "/services/teens-and-exams/"
+        },
+        {
+          "label": "Adults",
+          "href": "/services/courses-for-adults/"
+        }
+      ]
+    },
+    {
+      "title": "Verba",
+      "links": [
+        {
+          "label": "About",
+          "href": "/about/"
+        },
+        {
+          "label": "Stories",
+          "href": "/work/"
+        },
+        {
+          "label": "Contact",
+          "href": "/contact/"
+        }
+      ]
+    },
+    {
+      "title": "Legal",
+      "links": [
+        {
+          "label": "Privacy Policy",
+          "href": "/privacy-policy/"
+        },
+        {
+          "label": "Terms of Service",
+          "href": "/terms/"
+        },
+        {
+          "label": "Cookies",
+          "href": "/cookies/"
+        }
+      ]
+    }
+  ],
+  "legal": [
+    {
+      "label": "Privacy Policy",
+      "href": "/privacy-policy/"
+    },
+    {
+      "label": "Terms of Service",
+      "href": "/terms/"
+    },
+    {
+      "label": "Cookies",
+      "href": "/cookies/"
+    }
+  ],
+  "newsletter": {
+    "title": "Stay in touch",
+    "description": "Short news from us, a few times a year. No spam.",
+    "placeholder": "Your email address",
+    "consent": "I agree to the privacy policy."
+  },
+  "promo": {
+    "tagline": "Verba",
+    "title": "Ready to speak?",
+    "description": "Find a course that fits you.",
+    "ctaLabel": "Contact us",
+    "ctaHref": "/contact/",
+    "imageSrc": "/images/demo/verba-room-2.webp",
+    "imageAlt": "Classroom with a whiteboard and table"
+  }
+}

@@ -1,0 +1,49 @@
+---
+// Why: Verba headings set one foreign word in Newsreader italic with a marker stroke, the same
+// gesture as the hero. The word comes from JSON, so each language picks its own.
+import Heading from '@components/ui/atoms/Heading.astro';
+
+interface Props {
+  title: string;
+  accent?: string;
+  level?: 1 | 2 | 3;
+  class?: string;
+  tone?: 'light' | 'dark';
+}
+
+const { title, accent, level = 2, class: className = '', tone = 'light' } = Astro.props;
+const index = accent ? title.indexOf(accent) : -1;
+const before = index >= 0 ? title.slice(0, index) : title;
+const after = index >= 0 && accent ? title.slice(index + accent.length) : '';
+---
+
+<Heading level={level} variant="section-title" class:list={['marker-heading', tone === 'dark' && 'marker-heading--dark', className]}>
+  {before}{index >= 0 && <em class="marker-heading__foreign" lang="und">{accent}</em>}{after}
+</Heading>
+
+<style is:global>
+  .marker-heading {
+    font-weight: 800;
+    font-size: clamp(2rem, 1.4rem + 2.6vw, 3.5rem);
+    line-height: 1.02;
+    letter-spacing: -0.03em;
+    text-wrap: balance;
+  }
+  .marker-heading__foreign {
+    font-family: var(--font-serif);
+    font-style: italic;
+    font-weight: 400;
+    letter-spacing: -0.01em;
+    line-height: 0;
+    padding: 0 0.08em;
+    background-image: linear-gradient(transparent 55%, var(--color-brand-accent) 55%, var(--color-brand-accent) 88%, transparent 88%);
+    background-repeat: no-repeat;
+    -webkit-box-decoration-break: clone;
+    box-decoration-break: clone;
+  }
+  .marker-heading--dark { color: var(--color-on-primary); }
+  .marker-heading--dark .marker-heading__foreign {
+    color: var(--color-brand-accent);
+    background-image: linear-gradient(transparent 82%, color-mix(in oklab, var(--color-brand-accent) 45%, transparent) 82%, color-mix(in oklab, var(--color-brand-accent) 45%, transparent) 94%, transparent 94%);
+  }
+</style>

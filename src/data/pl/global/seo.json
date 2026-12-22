@@ -1,0 +1,12 @@
+{
+  "defaultTitle": "Verba | Szkoła językowa w Olsztynie",
+  "defaultDescription": "Kursy językowe dla dzieci, młodzieży, dorosłych i firm w Olsztynie.",
+  "defaultOgImage": "/og-image.png",
+  "index": false,
+  "follow": false,
+  "analytics": {
+    "googleAnalyticsId": "",
+    "googleTagManagerId": "",
+    "clarityId": ""
+  }
+}

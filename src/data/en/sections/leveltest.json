@@ -1,0 +1,102 @@
+{
+  "title": "Check your nivel in two minutes",
+  "titleAccent": "nivel",
+  "description": "Six English questions, from easy to hard. At the end you will see your level and the groups that match it.",
+  "progress": "Question {current} of {total}",
+  "language": "English",
+  "resultLabel": "Your level",
+  "groupsLabel": "Matching groups in February",
+  "restart": "Take the test again",
+  "enrol": "Sign up",
+  "message": "Hello, my level test result is {level}. I would like to join the {language} {group} group, {when}.",
+  "scoreLabel": "Correct answers: {score} of {total}",
+  "testLanguage": "EN",
+  "enrolHref": "/contact/",
+  "scoreToLevel": [
+    "A1",
+    "A2",
+    "B1",
+    "B1",
+    "B2",
+    "B2",
+    "C1"
+  ],
+  "questions": [
+    {
+      "question": "I ___ in Olsztyn since 2020.",
+      "answers": [
+        "live",
+        "have lived",
+        "am living"
+      ],
+      "correct": 1
+    },
+    {
+      "question": "If I ___ more time, I would travel more.",
+      "answers": [
+        "have",
+        "had",
+        "will have"
+      ],
+      "correct": 1
+    },
+    {
+      "question": "The report ___ by Friday, so we still have two days.",
+      "answers": [
+        "must finish",
+        "must be finished",
+        "must finishing"
+      ],
+      "correct": 1
+    },
+    {
+      "question": "I'd rather you ___ my desk while I'm away.",
+      "answers": [
+        "didn't touch",
+        "don't touch",
+        "not touch"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Hardly ___ the meeting started when the alarm went off.",
+      "answers": [
+        "had",
+        "has",
+        "did"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Her argument was so ___ that nobody questioned it.",
+      "answers": [
+        "compelling",
+        "compelled",
+        "compel"
+      ],
+      "correct": 0
+    }
+  ],
+  "levels": [
+    {
+      "code": "A1",
+      "summary": "You understand simple phrases and can introduce yourself. We start from the basics, without stress."
+    },
+    {
+      "code": "A2",
+      "summary": "You can manage in a shop or on a trip. Now it is time for relaxed everyday conversation."
+    },
+    {
+      "code": "B1",
+      "summary": "You can talk about work and plans, though words sometimes run out. We will work on fluency."
+    },
+    {
+      "code": "B2",
+      "summary": "You talk freely and follow films without subtitles. We polish precision and work vocabulary."
+    },
+    {
+      "code": "C1",
+      "summary": "You use the language flexibly, also at work. What remains is style and a certificate."
+    }
+  ]
+}

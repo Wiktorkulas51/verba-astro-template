@@ -1,0 +1,33 @@
+{
+  "seo": {
+    "title": "Kursy i przygotowanie do egzaminów dla młodzieży w Olsztynie | Verba",
+    "description": "Przygotowanie do egzaminu ósmoklasisty i matury, od 990 zł za semestr."
+  },
+  "label": "Młodzież i egzaminy",
+  "heroImage": {
+    "src": "/images/demo/verba-room-1.webp",
+    "alt": "Młodzież i egzaminy",
+    "note": "Małe grupy"
+  },
+  "tagline": "Kursy",
+  "title": "Młodzież i egzaminy",
+  "lead": "Przygotowanie do egzaminu ósmoklasisty i matury, od 990 zł za semestr.",
+  "sections": [
+    {
+      "heading": "Program",
+      "body": "Pracujemy na arkuszach z ostatnich lat, ćwiczymy wypowiedź ustną i pisanie. W marcu organizujemy próbny egzamin."
+    },
+    {
+      "heading": "Rytm zajęć",
+      "body": "30 spotkań po 90 minut w semestrze, w grupie do 8 osób. Do wyboru angielski i niemiecki."
+    },
+    {
+      "heading": "Cena",
+      "body": "Od 990 zł za semestr, czyli około 33 zł za lekcję. Podręcznik ustalamy przed zapisem."
+    }
+  ],
+  "cta": {
+    "label": "Skontaktuj się",
+    "href": "/contact/"
+  }
+}

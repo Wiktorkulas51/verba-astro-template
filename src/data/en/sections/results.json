@@ -1,0 +1,21 @@
+{
+  "title": "Results of the class of 2026",
+  "description": "We count every student who sat the exam, not only the best ones.",
+  "items": [
+    {
+      "value": "86%",
+      "label": "average English score in the year 8 national exam",
+      "detail": "42 students, regional average 66%"
+    },
+    {
+      "value": "84%",
+      "label": "average score in the extended English matura",
+      "detail": "27 students, 9 of them above 95%"
+    },
+    {
+      "value": "24",
+      "label": "Cambridge and Goethe certificates passed",
+      "detail": "FCE, CAE and Goethe B1 to C1, not a single failed session"
+    }
+  ]
+}

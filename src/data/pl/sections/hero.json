@@ -1,0 +1,32 @@
+{
+  "title": "Powiedz hello nowemu językowi",
+  "titleAccent": "hello",
+  "description": "Małe grupy do 8 osób w Olsztynie. Angielski, niemiecki, hiszpański, włoski i polski dla obcokrajowców, w tempie dopasowanym do Ciebie.",
+  "primaryCta": {
+    "label": "Zrób test poziomu",
+    "href": "/#level-test"
+  },
+  "secondaryCta": {
+    "label": "Historie kursantów",
+    "href": "/work/"
+  },
+  "rating": {
+    "score": "4,9",
+    "label": "ocena kursantów"
+  },
+  "image": {
+    "alt": "Dorośli uczą się z lektorką przy stole",
+    "placeholder": "Lektorka i dorośli kursanci przy stole",
+    "src": "/images/demo/verba-hero-portrait.webp"
+  },
+  "imageNote": "Małe grupy, prawdziwe rozmowy",
+  "quiz": {
+    "label": "Test poziomu, pytanie 1 z 6",
+    "question": "I ___ in Olsztyn since 2020.",
+    "answers": [
+      "live",
+      "have lived",
+      "am living"
+    ]
+  }
+}

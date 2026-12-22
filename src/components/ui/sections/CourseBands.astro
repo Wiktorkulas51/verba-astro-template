@@ -1,0 +1,101 @@
+---
+// Why: course types read as bands for age groups with the price right on the line, because people
+// compare semesters by price first. Language codes show what each band offers without flags.
+import Text from '@components/ui/atoms/Text.astro';
+import Heading from '@components/ui/atoms/Heading.astro';
+import ImageSlot from '@components/ui/atoms/ImageSlot.astro';
+import Container from '@components/ui/layout/Container.astro';
+import Section from '@components/ui/layout/Section.astro';
+import MarkerHeading from '@components/ui/molecules/MarkerHeading.astro';
+import { getContent } from '@data';
+import { getLocale } from '@/i18n/config';
+const { courses } = getContent(getLocale(Astro));
+// A quote on request has no per-semester unit.
+const hasAmount = (price: string) => /\d/.test(price);
+---
+
+<Section class="course-bands">
+  <Container>
+    <div class="mx-auto mb-12 grid max-w-[44rem] justify-items-center gap-4 text-center">
+      <MarkerHeading title={courses.title} accent={courses.titleAccent} />
+      <Text variant="lead" class="text-on-surface-variant">{courses.description}</Text>
+    </div>
+
+    <ul class="m-0 grid list-none gap-2 p-0">
+      {courses.items.map((course) => (
+        <li>
+          <a href={course.href} class="course-bands__band grid items-center gap-5 rounded-[1.25rem] p-3 text-inherit no-underline sm:grid-cols-[11rem_minmax(0,1fr)] lg:grid-cols-[13rem_minmax(0,1.3fr)_minmax(0,0.9fr)_15rem] lg:gap-8">
+            <ImageSlot class="course-bands__media aspect-[4/3] rounded-[0.9rem]" {...course.image} />
+            <div class="grid gap-2">
+              <div class="flex flex-wrap items-baseline gap-x-3 gap-y-1">
+                <Heading level={3} variant="section-subtitle" class="course-bands__title">{course.title}</Heading>
+                <span class="text-[0.9375rem] font-semibold text-on-surface-variant">{course.age}</span>
+              </div>
+              <Text variant="body" class="max-w-[46ch] text-on-surface-variant">{course.description}</Text>
+              <p class="m-0 flex flex-wrap gap-1.5 lg:hidden">
+                {course.languages.map((code) => <span class="course-bands__code">{code}</span>)}
+              </p>
+            </div>
+            <p class="m-0 hidden flex-wrap gap-1.5 lg:flex">
+              {course.languages.map((code) => <span class="course-bands__code">{code}</span>)}
+            </p>
+            <div class="flex items-center justify-between gap-5 sm:col-start-2 lg:col-start-auto lg:justify-end">
+              <p class="m-0 grid text-left lg:text-right">
+                <span class="font-heading text-xl font-extrabold">{course.price}</span>
+                {hasAmount(course.price) && <span class="text-sm text-on-surface-variant">{courses.priceUnit}</span>}
+                {course.perLesson && <span class="course-bands__lesson mt-1 text-sm font-semibold text-on-surface">{course.perLesson}</span>}
+              </p>
+              <span class="course-bands__arrow grid size-12 shrink-0 place-items-center rounded-full bg-primary text-on-primary" aria-hidden="true">
+                <svg class="size-5" viewBox="0 0 20 20" fill="none"><path d="M4 10h12m0 0-5-5m5 5-5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" /></svg>
+              </span>
+            </div>
+          </a>
+        </li>
+      ))}
+    </ul>
+  </Container>
+</Section>
+
+<style is:global>
+  .course-bands__band {
+    border: 1px solid var(--color-outline-variant);
+    background: var(--color-surface);
+    transition: background-color 0.3s ease, border-color 0.3s ease;
+  }
+  .course-bands__title { font-size: clamp(1.4rem, 1.15rem + 1vw, 2rem); font-weight: 800; line-height: 1.05; }
+  /* The per-lesson price gets the same marker stroke as the headings, so the cheaper-sounding number is the one people remember. */
+  .course-bands__lesson {
+    justify-self: start;
+    padding: 0 0.1em;
+    background-image: linear-gradient(transparent 58%, var(--color-brand-accent) 58%, var(--color-brand-accent) 92%, transparent 92%);
+  }
+  @media (min-width: 64rem) {
+    .course-bands__lesson { justify-self: end; }
+  }
+  .course-bands__code {
+    padding: 0.2rem 0.5rem;
+    border: 1px solid var(--color-outline-variant);
+    border-radius: 0.4rem;
+    font-size: 0.8125rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+  }
+  .course-bands__media img { transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1); }
+  .course-bands__arrow { transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1), background-color 0.3s ease, color 0.3s ease; }
+  .course-bands__band:hover,
+  .course-bands__band:focus-visible {
+    background: var(--color-tertiary-container);
+    border-color: var(--color-brand-accent);
+  }
+  .course-bands__band:hover .course-bands__media img { transform: scale(1.05); }
+  .course-bands__band:hover .course-bands__arrow,
+  .course-bands__band:focus-visible .course-bands__arrow {
+    background: var(--color-brand-accent);
+    color: var(--color-brand-primary);
+    transform: translateX(0.25rem);
+  }
+  .course-bands__band:focus-visible { outline: 2px solid var(--color-brand-primary); outline-offset: 3px; }
+  @media (prefers-reduced-motion: reduce) {
+    .course-bands__band, .course-bands__media img, .course-bands__arrow { transition: none; }
+  }
+</style>

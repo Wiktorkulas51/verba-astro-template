@@ -1,0 +1,33 @@
+{
+  "seo": {
+    "title": "About Verba, a language school in Olsztyn",
+    "description": "Meet Verba language school in Olsztyn."
+  },
+  "label": "About",
+  "heroImage": {
+    "src": "/images/demo/verba-room-1.webp",
+    "alt": "A language class around a table",
+    "note": "Small groups"
+  },
+  "tagline": "About us",
+  "title": "Language opens conversations",
+  "lead": "We teach in small groups in the heart of Olsztyn.",
+  "sections": [
+    {
+      "heading": "Who we are",
+      "body": "Teachers who enjoy learning through conversation."
+    },
+    {
+      "heading": "Where we teach",
+      "body": "Our bright classrooms are close to Olsztyn’s old town."
+    },
+    {
+      "heading": "How we teach",
+      "body": "We match your level and help you use the language in everyday situations."
+    }
+  ],
+  "cta": {
+    "label": "Contact us",
+    "href": "/contact/"
+  }
+}

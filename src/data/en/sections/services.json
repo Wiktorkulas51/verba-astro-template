@@ -1,0 +1,50 @@
+{
+  "title": "Languages for every stage",
+  "description": "Choose a course for your age and goals.",
+  "link": {
+    "label": "All courses",
+    "href": "/services/"
+  },
+  "items": [
+    {
+      "title": "Courses for children",
+      "description": "Learn through conversation and play, from PLN 790 per semester.",
+      "href": "/services/courses-for-children/",
+      "image": {
+        "alt": "Children and teacher at a table",
+        "placeholder": "Children and teacher at a table",
+        "src": "/images/demo/verba-children.webp"
+      }
+    },
+    {
+      "title": "Teens and exams",
+      "description": "Prepare for school leaving exams, from PLN 990 per semester.",
+      "href": "/services/teens-and-exams/",
+      "image": {
+        "alt": "Teenagers and teacher studying together",
+        "placeholder": "Teenagers and teacher studying together",
+        "src": "/images/demo/verba-teen.webp"
+      }
+    },
+    {
+      "title": "Courses for adults",
+      "description": "Small groups from A1 to C1, from PLN 990 per semester.",
+      "href": "/services/courses-for-adults/",
+      "image": {
+        "alt": "Adults talking in a small group",
+        "placeholder": "Adults talking in a small group",
+        "src": "/images/demo/verba-adults.webp"
+      }
+    },
+    {
+      "title": "Languages for business",
+      "description": "Training tailored to your team, individually priced.",
+      "href": "/services/",
+      "image": {
+        "alt": "Teacher and adults during a lesson",
+        "placeholder": "Teacher and adults during a lesson",
+        "src": "/images/demo/verba-business.webp"
+      }
+    }
+  ]
+}

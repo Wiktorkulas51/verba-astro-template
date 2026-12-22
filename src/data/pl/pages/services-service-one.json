@@ -1,0 +1,33 @@
+{
+  "seo": {
+    "title": "Kursy językowe dla dzieci w Olsztynie | Verba",
+    "description": "Nauka przez rozmowę i zabawę, od 790 zł za semestr."
+  },
+  "label": "Kursy dla dzieci",
+  "heroImage": {
+    "src": "/images/demo/verba-room-2.webp",
+    "alt": "Kursy dla dzieci",
+    "note": "Małe grupy"
+  },
+  "tagline": "Kursy",
+  "title": "Kursy dla dzieci",
+  "lead": "Nauka przez rozmowę i zabawę, od 790 zł za semestr.",
+  "sections": [
+    {
+      "heading": "Program",
+      "body": "Dzieci od 7 do 12 lat uczą się przez rozmowę, gry i piosenki. Raz w miesiącu rodzic dostaje krótką informację o postępach."
+    },
+    {
+      "heading": "Rytm zajęć",
+      "body": "30 spotkań po 90 minut w semestrze, w grupie do 8 osób. Do wyboru angielski, niemiecki i hiszpański."
+    },
+    {
+      "heading": "Cena",
+      "body": "Od 790 zł za semestr, czyli około 27 zł za lekcję. Podręcznik ustalamy przed zapisem."
+    }
+  ],
+  "cta": {
+    "label": "Skontaktuj się",
+    "href": "/contact/"
+  }
+}

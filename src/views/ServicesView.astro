@@ -1,0 +1,27 @@
+---
+import Layout from '@layouts/Layout.astro';
+import PageHero from '@components/ui/molecules/PageHero.astro';
+import ServicesGrid from '@components/ui/sections/ServicesGrid.astro';
+import ProcessSteps from '@components/ui/sections/ProcessSteps.astro';
+import CtaPanel from '@components/ui/sections/CtaPanel.astro';
+import { getContent } from '@data';
+import { getLocale } from '@/i18n/config';
+
+const locale = getLocale(Astro);
+const { servicesPage } = getContent(locale);
+---
+
+<Layout title={servicesPage.seo.title} description={servicesPage.seo.description}>
+  <PageHero
+    variant="banner"
+    title={servicesPage.title}
+    pageLabel={servicesPage.label}
+    description={servicesPage.lead}
+    primaryAction={servicesPage.cta}
+    image={{ src: servicesPage.heroImage?.src, alt: servicesPage.heroImage?.alt ?? '' }}
+    imagePlaceholder={locale === 'pl' ? 'Lekcja języka w sali w Olsztynie.' : 'A language lesson in a classroom in Olsztyn.'}
+  />
+  <ServicesGrid id="services-list" showLink={false} showHead={false} />
+  <ProcessSteps />
+  <CtaPanel />
+</Layout>

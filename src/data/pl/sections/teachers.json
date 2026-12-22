@@ -1,0 +1,72 @@
+{
+  "title": "Lektorzy od small talk do matury",
+  "titleAccent": "small talk",
+  "description": "Każdy lektor uczy jednego języka i zostaje z grupą przez cały semestr.",
+  "items": [
+    {
+      "name": "Anna Kowalska",
+      "language": "EN",
+      "languageName": "Angielski",
+      "quote": "Let’s talk!",
+      "quoteTranslation": "Porozmawiajmy!",
+      "note": "CELTA, 9 lat w Verba, prowadzi grupy maturalne",
+      "image": {
+        "src": "/images/demo/verba-teacher-1.webp",
+        "alt": "Lektorka przy stole",
+        "placeholder": "Lektorka przy stole"
+      }
+    },
+    {
+      "name": "Piotr Nowak",
+      "language": "DE",
+      "languageName": "Niemiecki",
+      "quote": "Jeder Schritt zählt.",
+      "quoteTranslation": "Każdy krok się liczy.",
+      "note": "Goethe-Zertifikat C2, kursy dla firm z branży transportowej",
+      "image": {
+        "src": "/images/demo/verba-teacher-2.webp",
+        "alt": "Lektor siedzi przy stole w sali",
+        "placeholder": "Lektor siedzi przy stole w sali"
+      }
+    },
+    {
+      "name": "Marta Zielińska",
+      "language": "ES",
+      "languageName": "Hiszpański",
+      "quote": "¡Vamos a hablar!",
+      "quoteTranslation": "Pogadajmy!",
+      "note": "Mieszkała 4 lata w Walencji, uczy dorosłych od A1",
+      "image": {
+        "src": "/images/demo/verba-teacher-3.webp",
+        "alt": "Lektorka przy stole",
+        "placeholder": "Lektorka przy stole"
+      }
+    },
+    {
+      "name": "Tomasz Wójcik",
+      "language": "IT",
+      "languageName": "Włoski",
+      "quote": "Parliamo insieme!",
+      "quoteTranslation": "Rozmawiajmy razem!",
+      "note": "Filologia włoska UW, kuchnia i podróże w programie zajęć",
+      "image": {
+        "src": "/images/demo/verba-teacher-4.webp",
+        "alt": "Lektor siedzi przy stole w sali",
+        "placeholder": "Lektor siedzi przy stole w sali"
+      }
+    },
+    {
+      "name": "Katarzyna Mazur",
+      "language": "PL",
+      "languageName": "Polski dla obcokrajowców",
+      "quote": "Mówmy po polsku!",
+      "quoteTranslation": "Mówmy po polsku!",
+      "note": "Egzaminatorka certyfikatów z języka polskiego jako obcego",
+      "image": {
+        "src": "/images/demo/verba-teacher-5.webp",
+        "alt": "Portret lektorki",
+        "placeholder": "Portret lektorki"
+      }
+    }
+  ]
+}

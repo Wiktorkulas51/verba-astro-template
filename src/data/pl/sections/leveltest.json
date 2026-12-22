@@ -1,0 +1,102 @@
+{
+  "title": "Sprawdź swój level w dwie minuty",
+  "titleAccent": "level",
+  "description": "Sześć pytań z angielskiego, od łatwych do trudnych. Na końcu zobaczysz poziom i grupy, które do niego pasują.",
+  "progress": "Pytanie {current} z {total}",
+  "language": "Angielski",
+  "resultLabel": "Twój poziom",
+  "groupsLabel": "Pasujące grupy w lutym",
+  "restart": "Zrób test jeszcze raz",
+  "enrol": "Zapisz się",
+  "message": "Dzień dobry, test poziomu wyszedł mi {level}. Chcę zapisać się do grupy {language} {group}, {when}.",
+  "scoreLabel": "Poprawne odpowiedzi: {score} z {total}",
+  "testLanguage": "EN",
+  "enrolHref": "/contact/",
+  "scoreToLevel": [
+    "A1",
+    "A2",
+    "B1",
+    "B1",
+    "B2",
+    "B2",
+    "C1"
+  ],
+  "questions": [
+    {
+      "question": "I ___ in Olsztyn since 2020.",
+      "answers": [
+        "live",
+        "have lived",
+        "am living"
+      ],
+      "correct": 1
+    },
+    {
+      "question": "If I ___ more time, I would travel more.",
+      "answers": [
+        "have",
+        "had",
+        "will have"
+      ],
+      "correct": 1
+    },
+    {
+      "question": "The report ___ by Friday, so we still have two days.",
+      "answers": [
+        "must finish",
+        "must be finished",
+        "must finishing"
+      ],
+      "correct": 1
+    },
+    {
+      "question": "I'd rather you ___ my desk while I'm away.",
+      "answers": [
+        "didn't touch",
+        "don't touch",
+        "not touch"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Hardly ___ the meeting started when the alarm went off.",
+      "answers": [
+        "had",
+        "has",
+        "did"
+      ],
+      "correct": 0
+    },
+    {
+      "question": "Her argument was so ___ that nobody questioned it.",
+      "answers": [
+        "compelling",
+        "compelled",
+        "compel"
+      ],
+      "correct": 0
+    }
+  ],
+  "levels": [
+    {
+      "code": "A1",
+      "summary": "Rozumiesz proste zwroty i potrafisz się przedstawić. Zaczniemy od podstaw, bez stresu."
+    },
+    {
+      "code": "A2",
+      "summary": "Dogadasz się w sklepie i w podróży. Teraz czas na swobodną rozmowę o codzienności."
+    },
+    {
+      "code": "B1",
+      "summary": "Opowiesz o pracy i planach, choć czasem brakuje Ci słów. Popracujemy nad płynnością."
+    },
+    {
+      "code": "B2",
+      "summary": "Swobodnie rozmawiasz i rozumiesz filmy bez napisów. Szlifujemy precyzję i słownictwo zawodowe."
+    },
+    {
+      "code": "C1",
+      "summary": "Używasz języka elastycznie, także w pracy. Zostaje dopracowanie stylu i certyfikat."
+    }
+  ]
+}

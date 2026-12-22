@@ -1,0 +1,33 @@
+{
+  "seo": {
+    "title": "Language courses for children in Olsztyn | Verba",
+    "description": "Learn through conversation and play, from PLN 790 per semester."
+  },
+  "label": "Courses for children",
+  "heroImage": {
+    "src": "/images/demo/verba-room-2.webp",
+    "alt": "Courses for children",
+    "note": "Small groups"
+  },
+  "tagline": "Courses",
+  "title": "Courses for children",
+  "lead": "Learn through conversation and play, from PLN 790 per semester.",
+  "sections": [
+    {
+      "heading": "Programme",
+      "body": "Children aged 7 to 12 learn through conversation, games and songs. Once a month parents get a short note on progress."
+    },
+    {
+      "heading": "Schedule",
+      "body": "30 meetings of 90 minutes per semester, in groups of up to 8. Choose English, German or Spanish."
+    },
+    {
+      "heading": "Price",
+      "body": "From PLN 790 per semester, about PLN 27 per lesson. We agree on the textbook before enrolment."
+    }
+  ],
+  "cta": {
+    "label": "Contact us",
+    "href": "/contact/"
+  }
+}

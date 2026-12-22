@@ -1,0 +1,3 @@
+/* Verba uses Red Hat Display for all text and Newsreader italic only for foreign words. */
+@import "@fontsource-variable/red-hat-display";
+@import "@fontsource/newsreader/400-italic.css";

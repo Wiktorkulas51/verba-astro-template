@@ -1,0 +1,72 @@
+{
+  "title": "Teachers from hola to final exams",
+  "titleAccent": "hola",
+  "description": "Every teacher teaches one language and stays with the group for the whole semester.",
+  "items": [
+    {
+      "name": "Anna Kowalska",
+      "language": "EN",
+      "languageName": "English",
+      "quote": "Let’s talk!",
+      "quoteTranslation": "Let us talk!",
+      "note": "CELTA, 9 years at Verba, teaches exam groups",
+      "image": {
+        "src": "/images/demo/verba-teacher-1.webp",
+        "alt": "Teacher at a table",
+        "placeholder": "Teacher at a table"
+      }
+    },
+    {
+      "name": "Piotr Nowak",
+      "language": "DE",
+      "languageName": "German",
+      "quote": "Jeder Schritt zählt.",
+      "quoteTranslation": "Every step counts.",
+      "note": "Goethe-Zertifikat C2, company courses for logistics teams",
+      "image": {
+        "src": "/images/demo/verba-teacher-2.webp",
+        "alt": "Teacher seated at a table in a classroom",
+        "placeholder": "Teacher seated at a table in a classroom"
+      }
+    },
+    {
+      "name": "Marta Zielińska",
+      "language": "ES",
+      "languageName": "Spanish",
+      "quote": "¡Vamos a hablar!",
+      "quoteTranslation": "Let us chat!",
+      "note": "Lived 4 years in Valencia, teaches adults from A1",
+      "image": {
+        "src": "/images/demo/verba-teacher-3.webp",
+        "alt": "Teacher at a table",
+        "placeholder": "Teacher at a table"
+      }
+    },
+    {
+      "name": "Tomasz Wójcik",
+      "language": "IT",
+      "languageName": "Italian",
+      "quote": "Parliamo insieme!",
+      "quoteTranslation": "Let us talk together!",
+      "note": "Italian philology, food and travel built into every lesson",
+      "image": {
+        "src": "/images/demo/verba-teacher-4.webp",
+        "alt": "Teacher seated at a table in a classroom",
+        "placeholder": "Teacher seated at a table in a classroom"
+      }
+    },
+    {
+      "name": "Katarzyna Mazur",
+      "language": "PL",
+      "languageName": "Polish for foreigners",
+      "quote": "Mówmy po polsku!",
+      "quoteTranslation": "Let us speak Polish!",
+      "note": "Examiner for Polish as a foreign language certificates",
+      "image": {
+        "src": "/images/demo/verba-teacher-5.webp",
+        "alt": "Portrait of a teacher",
+        "placeholder": "Portrait of a teacher"
+      }
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "seo": {
+    "title": "Kursy językowe w małych grupach | Verba, Olsztyn",
+    "description": "Kursy językowe w Olsztynie dla każdego wieku."
+  },
+  "label": "Kursy",
+  "heroImage": {
+    "src": "/images/demo/verba-hero.webp",
+    "alt": "Grupa kursantów przy stole"
+  },
+  "tagline": "Kursy",
+  "title": "Wybierz kurs dla siebie",
+  "lead": "Od pierwszych słów po egzamin i rozmowy w pracy.",
+  "sections": [
+    {
+      "heading": "Kursy dla dzieci",
+      "body": "Nauka przez rozmowę i zabawę, od 790 zł za semestr."
+    },
+    {
+      "heading": "Młodzież i egzaminy",
+      "body": "Przygotowanie do egzaminu ósmoklasisty i matury, od 990 zł za semestr."
+    },
+    {
+      "heading": "Kursy dla dorosłych",
+      "body": "Małe grupy na poziomach A1 do C1, od 990 zł za semestr."
+    },
+    {
+      "heading": "Języki dla firm",
+      "body": "Zajęcia dopasowane do potrzeb zespołu, wycena indywidualna."
+    }
+  ],
+  "cta": {
+    "label": "Skontaktuj się",
+    "href": "/contact/"
+  }
+}

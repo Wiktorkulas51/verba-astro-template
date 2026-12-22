@@ -1,0 +1,47 @@
+{
+  "title": "A course for your stage",
+  "titleAccent": "stage",
+  "description": "Four paths in small groups of up to 8 people. Prices are per semester, which means 30 lessons of 90 minutes.",
+  "priceUnit": "per semester",
+  "items": [
+    {
+      "title": "Children",
+      "age": "7 to 12 years",
+      "description": "Conversation and play instead of cramming. Once a month parents get a short progress note.",
+      "languages": ["EN", "DE", "ES"],
+      "price": "from PLN 790",
+      "perLesson": "about PLN 27 per lesson",
+      "href": "/services/courses-for-children/",
+      "image": { "alt": "Children with a teacher at a table", "placeholder": "Children with a teacher at a table", "src": "/images/demo/verba-children.webp" }
+    },
+    {
+      "title": "Teens and exams",
+      "age": "13 to 19 years",
+      "description": "Preparation for school leaving exams on past papers, with a mock exam every March.",
+      "languages": ["EN", "DE"],
+      "price": "from PLN 990",
+      "perLesson": "about PLN 33 per lesson",
+      "href": "/services/teens-and-exams/",
+      "image": { "alt": "Teenagers with a teacher over books", "placeholder": "Teenagers with a teacher over books", "src": "/images/demo/verba-teen.webp" }
+    },
+    {
+      "title": "Adults",
+      "age": "A1 to C1",
+      "description": "Evening groups twice a week, for work, travel or a certificate.",
+      "languages": ["EN", "DE", "ES", "IT", "PL"],
+      "price": "from PLN 990",
+      "perLesson": "about PLN 33 per lesson",
+      "href": "/services/courses-for-adults/",
+      "image": { "alt": "Adults talk in a small group", "placeholder": "Adults talk in a small group", "src": "/images/demo/verba-adults.webp" }
+    },
+    {
+      "title": "Companies",
+      "age": "teams of 3 or more",
+      "description": "Lessons at your office or ours, a programme built for your industry and a report after every semester.",
+      "languages": ["EN", "DE"],
+      "price": "individual quote",
+      "href": "/services/",
+      "image": { "alt": "A teacher with adults during a lesson", "placeholder": "A teacher with adults during a lesson", "src": "/images/demo/verba-business.webp" }
+    }
+  ]
+}

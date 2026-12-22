@@ -1,0 +1,43 @@
+---
+import { getContent } from '@data';
+import { getLocale } from '@/i18n/config';
+import type { CompanyConfig } from '@/types/config';
+const { company: companyRaw } = getContent(getLocale(Astro));
+
+const company = companyRaw as unknown as CompanyConfig;
+
+interface Props {
+	variant?: "light" | "dark" | "inherit";
+	showText?: boolean;
+	className?: string;
+	/** `compact`, mniejsza ikona i typografia pod pasek nav */
+	density?: "default" | "compact";
+}
+
+const { variant = "dark", showText = true, className = "", density = "default" } = Astro.props;
+
+// Bundled marks have an explicit reversed asset, so their colors stay intentional.
+const configuredLogo = company.branding.logoImage || '/logo.svg';
+const isBundledLogo = ['/assets/brand/logo.svg', '/logo.svg'].includes(configuredLogo);
+const assetName = showText ? 'logo' : 'symbol';
+const logoPath = isBundledLogo
+  ? `/assets/brand/${assetName}${variant === "light" ? "-light" : ""}.svg`
+  : configuredLogo;
+const imageToneClass = !isBundledLogo && variant === "light" ? "invert hue-rotate-180" : "";
+const logoWidth = isBundledLogo ? (showText ? 228 : 64) : 512;
+const logoHeight = isBundledLogo ? 64 : 512;
+---
+
+<div class={`flex items-center ${density === "compact" ? "gap-2" : "gap-3"} ${className}`}>
+  <img
+    src={logoPath}
+    alt={`${company.name} ${company.branding.logoSuffix || ""}`}
+    width={logoWidth}
+    height={logoHeight}
+    loading="eager"
+    class:list={[
+      density === "compact" ? "h-9 w-auto object-contain lg:h-11" : "h-10 lg:h-12 w-auto object-contain",
+      imageToneClass,
+    ]}
+  />
+</div>

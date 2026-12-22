@@ -1,0 +1,33 @@
+{
+  "seo": {
+    "title": "Language courses and exam prep for teens in Olsztyn | Verba",
+    "description": "Prepare for school leaving exams, from PLN 990 per semester."
+  },
+  "label": "Teens and exams",
+  "heroImage": {
+    "src": "/images/demo/verba-room-1.webp",
+    "alt": "Teens and exams",
+    "note": "Small groups"
+  },
+  "tagline": "Courses",
+  "title": "Teens and exams",
+  "lead": "Prepare for school leaving exams, from PLN 990 per semester.",
+  "sections": [
+    {
+      "heading": "Programme",
+      "body": "We work with papers from recent years and practise speaking and writing. In March we run a mock exam."
+    },
+    {
+      "heading": "Schedule",
+      "body": "30 meetings of 90 minutes per semester, in groups of up to 8. Choose English or German."
+    },
+    {
+      "heading": "Price",
+      "body": "From PLN 990 per semester, about PLN 33 per lesson. We agree on the textbook before enrolment."
+    }
+  ],
+  "cta": {
+    "label": "Contact us",
+    "href": "/contact/"
+  }
+}

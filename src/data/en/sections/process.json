@@ -1,0 +1,18 @@
+{
+  "title": "Three steps to your group",
+  "description": "Find your level, choose a time and start speaking.",
+  "steps": [
+    {
+      "title": "Find your level",
+      "description": "Tell us about your goals."
+    },
+    {
+      "title": "Choose a group",
+      "description": "We will find a level and schedule that fit."
+    },
+    {
+      "title": "Start learning",
+      "description": "Meet your teacher and practise in a small group."
+    }
+  ]
+}

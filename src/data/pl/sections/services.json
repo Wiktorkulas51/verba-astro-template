@@ -1,0 +1,50 @@
+{
+  "title": "Język na każdym etapie",
+  "description": "Wybierz kurs dopasowany do wieku i celu.",
+  "link": {
+    "label": "Wszystkie kursy",
+    "href": "/services/"
+  },
+  "items": [
+    {
+      "title": "Kursy dla dzieci",
+      "description": "Nauka przez rozmowę i zabawę, od 790 zł za semestr.",
+      "href": "/services/courses-for-children/",
+      "image": {
+        "alt": "Dzieci z lektorką przy stole",
+        "placeholder": "Dzieci z lektorką przy stole",
+        "src": "/images/demo/verba-children.webp"
+      }
+    },
+    {
+      "title": "Młodzież i egzaminy",
+      "description": "Przygotowanie do egzaminu ósmoklasisty i matury, od 990 zł za semestr.",
+      "href": "/services/teens-and-exams/",
+      "image": {
+        "alt": "Nastolatkowie z lektorką nad książkami",
+        "placeholder": "Nastolatkowie z lektorką nad książkami",
+        "src": "/images/demo/verba-teen.webp"
+      }
+    },
+    {
+      "title": "Kursy dla dorosłych",
+      "description": "Małe grupy na poziomach A1 do C1, od 990 zł za semestr.",
+      "href": "/services/courses-for-adults/",
+      "image": {
+        "alt": "Dorośli rozmawiają w małej grupie",
+        "placeholder": "Dorośli rozmawiają w małej grupie",
+        "src": "/images/demo/verba-adults.webp"
+      }
+    },
+    {
+      "title": "Języki dla firm",
+      "description": "Zajęcia dopasowane do potrzeb zespołu, wycena indywidualna.",
+      "href": "/services/",
+      "image": {
+        "alt": "Lektorka i dorośli podczas zajęć",
+        "placeholder": "Lektorka i dorośli podczas zajęć",
+        "src": "/images/demo/verba-business.webp"
+      }
+    }
+  ]
+}

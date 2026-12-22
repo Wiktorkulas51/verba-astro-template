@@ -1,0 +1,47 @@
+{
+  "title": "Kurs na Twoim etapie",
+  "titleAccent": "etapie",
+  "description": "Cztery ścieżki w małych grupach do 8 osób. Cena dotyczy semestru, czyli 30 spotkań po 90 minut.",
+  "priceUnit": "za semestr",
+  "items": [
+    {
+      "title": "Dzieci",
+      "age": "7 do 12 lat",
+      "description": "Rozmowa i zabawa zamiast wkuwania. Raz w miesiącu krótka informacja dla rodzica o postępach.",
+      "languages": ["EN", "DE", "ES"],
+      "price": "od 790 zł",
+      "perLesson": "ok. 27 zł za lekcję",
+      "href": "/services/courses-for-children/",
+      "image": { "alt": "Dzieci z lektorką przy stole", "placeholder": "Dzieci z lektorką przy stole", "src": "/images/demo/verba-children.webp" }
+    },
+    {
+      "title": "Młodzież i egzaminy",
+      "age": "13 do 19 lat",
+      "description": "Przygotowanie do egzaminu ósmoklasisty i matury na arkuszach z ostatnich lat, próbny egzamin w marcu.",
+      "languages": ["EN", "DE"],
+      "price": "od 990 zł",
+      "perLesson": "ok. 33 zł za lekcję",
+      "href": "/services/teens-and-exams/",
+      "image": { "alt": "Nastolatkowie z lektorką nad książkami", "placeholder": "Nastolatkowie z lektorką nad książkami", "src": "/images/demo/verba-teen.webp" }
+    },
+    {
+      "title": "Dorośli",
+      "age": "A1 do C1",
+      "description": "Wieczorne grupy dwa razy w tygodniu, język do pracy, na wyjazd albo do certyfikatu.",
+      "languages": ["EN", "DE", "ES", "IT", "PL"],
+      "price": "od 990 zł",
+      "perLesson": "ok. 33 zł za lekcję",
+      "href": "/services/courses-for-adults/",
+      "image": { "alt": "Dorośli rozmawiają w małej grupie", "placeholder": "Dorośli rozmawiają w małej grupie", "src": "/images/demo/verba-adults.webp" }
+    },
+    {
+      "title": "Firmy",
+      "age": "zespoły od 3 osób",
+      "description": "Zajęcia w Twoim biurze albo u nas, program ułożony pod branżę i raport po każdym semestrze.",
+      "languages": ["EN", "DE"],
+      "price": "wycena indywidualna",
+      "href": "/services/",
+      "image": { "alt": "Lektorka i dorośli podczas zajęć", "placeholder": "Lektorka i dorośli podczas zajęć", "src": "/images/demo/verba-business.webp" }
+    }
+  ]
+}

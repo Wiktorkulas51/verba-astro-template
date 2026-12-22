@@ -1,0 +1,24 @@
+{
+  "seo": {
+    "title": "Regulamin | Verba, szkoła językowa",
+    "description": "Informacje o kursach pomagają porównać ofertę szkoły."
+  },
+  "label": "Regulamin",
+  "tagline": "Prawne",
+  "title": "Regulamin",
+  "lead": "Zasady zapisów i korzystania ze strony szkoły Verba.",
+  "sections": [
+    {
+      "heading": "Treści na stronie",
+      "body": "Opisy kursów i test poziomujący pomagają wybrać grupę. Ostateczny poziom potwierdza lektor."
+    },
+    {
+      "heading": "Zapisy",
+      "body": "Miejsce w grupie rezerwujesz telefonicznie, mailowo lub w sekretariacie. Grupa liczy najwyżej 8 osób."
+    },
+    {
+      "heading": "Płatność",
+      "body": "Cena dotyczy semestru. Warunki płatności i podręcznik ustalamy przed zapisem."
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "title": "Historie naszych kursantów",
+  "titleAccent": "kursantów",
+  "rating": {
+    "score": "4,9",
+    "label": "ocena kursantów"
+  },
+  "items": [
+    {
+      "quote": "Dwa wieczory w tygodniu przez dwa lata. W zeszłym miesiącu poprowadziłam rozmowę z klientem po angielsku bez układania zdań w głowie.",
+      "author": "Marta",
+      "role": "angielski, grupa wieczorowa",
+      "progress": { "from": "A2", "to": "B2", "label": "w 2 lata" }
+    },
+    {
+      "quote": "Córka przestała bać się zadań ustnych. Próbny egzamin w marcu pokazał jej dokładnie, jak będzie wyglądał prawdziwy.",
+      "author": "Anna",
+      "role": "mama ósmoklasistki",
+      "progress": { "from": "A2", "to": "B1", "label": "w rok" }
+    },
+    {
+      "quote": "W sześcioosobowej grupie nie da się schować w ostatniej ławce. Po semestrze wreszcie zamówiłem kolację w Berlinie po niemiecku.",
+      "author": "Piotr",
+      "role": "niemiecki, dorośli",
+      "progress": { "from": "A1", "to": "A2", "label": "w semestr" }
+    }
+  ]
+}

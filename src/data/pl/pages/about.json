@@ -1,0 +1,33 @@
+{
+  "seo": {
+    "title": "O Verba, szkole językowej w Olsztynie",
+    "description": "Poznaj szkołę językową Verba w Olsztynie."
+  },
+  "label": "O nas",
+  "heroImage": {
+    "src": "/images/demo/verba-room-1.webp",
+    "alt": "Zajęcia językowe przy stole",
+    "note": "Małe grupy"
+  },
+  "tagline": "O nas",
+  "title": "Język otwiera rozmowę",
+  "lead": "Uczymy w małych grupach w sercu Olsztyna.",
+  "sections": [
+    {
+      "heading": "Kim jesteśmy",
+      "body": "Zespół lektorów, którzy lubią uczyć przez rozmowę."
+    },
+    {
+      "heading": "Gdzie uczymy",
+      "body": "Spotykamy się w jasnych salach blisko olsztyńskiej starówki."
+    },
+    {
+      "heading": "Jak uczymy",
+      "body": "Dobieramy poziom i pomagamy przełożyć wiedzę na codzienne sytuacje."
+    }
+  ],
+  "cta": {
+    "label": "Skontaktuj się",
+    "href": "/contact/"
+  }
+}

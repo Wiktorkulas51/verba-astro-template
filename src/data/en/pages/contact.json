@@ -1,0 +1,31 @@
+{
+  "seo": {
+    "title": "Contact | Verba language school, Olsztyn",
+    "description": "Get in touch with a short message or a phone call. We reply within one working day."
+  },
+  "label": "Contact",
+  "heroImage": {
+    "src": "/images/demo/verba-room-2.webp",
+    "alt": "Language classroom"
+  },
+  "contactCard": {
+    "title": "Talk to us directly",
+    "phone": "Phone",
+    "email": "Email",
+    "hours": "Opening hours",
+    "address": "Address"
+  },
+  "tagline": "Contact",
+  "title": "Let’s talk about your course",
+  "lead": "Tell us which language interests you and when you are available.",
+  "sections": [
+    {
+      "heading": "What to include",
+      "body": "Tell us the language, student’s age and preferred days."
+    },
+    {
+      "heading": "What happens next",
+      "body": "We will help you choose a level and group time."
+    }
+  ]
+}

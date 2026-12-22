@@ -1,0 +1,23 @@
+{
+  "title": "Blisko ludzi i ich celów",
+  "description": "W Verba uczymy języków w Olsztynie, w małych grupach i przy wspólnym stole.",
+  "image": {
+    "alt": "Jasna sala do nauki języków",
+    "placeholder": "Jasna sala z długim stołem i krzesłami",
+    "src": "/images/demo/verba-room-1.webp"
+  },
+  "stats": [
+    {
+      "value": "8",
+      "label": "osób w grupie"
+    },
+    {
+      "value": "5",
+      "label": "języków"
+    },
+    {
+      "value": "2",
+      "label": "spotkania tygodniowo"
+    }
+  ]
+}

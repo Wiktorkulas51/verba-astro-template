@@ -1,0 +1,44 @@
+{
+  "seo": {
+    "title": "Historie kursantów | Verba, szkoła językowa w Olsztynie",
+    "description": "Poznaj historie kursantów Verba."
+  },
+  "label": "Historie",
+  "heroImage": {
+    "src": "/images/demo/verba-hero.webp",
+    "alt": "Grupa kursantów przy stole"
+  },
+  "tagline": "Historie",
+  "title": "Każda rozmowa ma swój początek",
+  "lead": "Z różnymi celami, ale z jednym początkiem: pierwszą rozmową na zajęciach.",
+  "sections": [
+    {
+      "heading": "Od A2 do B2",
+      "body": "Marta zaczęła od krótkich maili do klientów. Po dwóch latach prowadzi po angielsku spotkania w pracy.",
+      "image": {
+        "src": "/images/demo/verba-business.webp",
+        "alt": "Lektorka i dorośli podczas zajęć"
+      }
+    },
+    {
+      "heading": "Przed egzaminem",
+      "body": "Anna ćwiczyła na arkuszach z ostatnich lat i na próbnym egzaminie w marcu. Do egzaminu ósmoklasisty podeszła spokojniej.",
+      "image": {
+        "src": "/images/demo/verba-teen.webp",
+        "alt": "Nastolatkowie z lektorką nad książkami"
+      }
+    },
+    {
+      "heading": "Pierwsze rozmowy",
+      "body": "Piotr uczy się niemieckiego od podstaw. Na wyjazdach sam zamawia, pyta o drogę i rozmawia z gospodarzami.",
+      "image": {
+        "src": "/images/demo/verba-adults.webp",
+        "alt": "Dorośli rozmawiają w małej grupie"
+      }
+    }
+  ],
+  "cta": {
+    "label": "Skontaktuj się",
+    "href": "/contact/"
+  }
+}

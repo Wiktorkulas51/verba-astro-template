@@ -1,0 +1,36 @@
+{
+  "seo": {
+    "title": "Language courses in small groups | Verba, Olsztyn",
+    "description": "Language courses for all ages in Olsztyn."
+  },
+  "label": "Courses",
+  "heroImage": {
+    "src": "/images/demo/verba-hero.webp",
+    "alt": "Example of our work from our courses"
+  },
+  "tagline": "Courses",
+  "title": "Choose your course",
+  "lead": "From first words to exams and conversations at work.",
+  "sections": [
+    {
+      "heading": "Courses for children",
+      "body": "Learn through conversation and play, from PLN 790 per semester."
+    },
+    {
+      "heading": "Teens and exams",
+      "body": "Prepare for school leaving exams, from PLN 990 per semester."
+    },
+    {
+      "heading": "Courses for adults",
+      "body": "Small groups from A1 to C1, from PLN 990 per semester."
+    },
+    {
+      "heading": "Languages for business",
+      "body": "Training tailored to your team, individually priced."
+    }
+  ],
+  "cta": {
+    "label": "Contact us",
+    "href": "/contact/"
+  }
+}

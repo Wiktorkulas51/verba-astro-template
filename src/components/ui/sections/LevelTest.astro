@@ -1,0 +1,259 @@
+---
+// Why: most visitors do not know their level, so the page answers it on the spot instead of sending
+// them to a contact form. The result links straight to two matching groups from the timetable.
+import Text from '@components/ui/atoms/Text.astro';
+import Container from '@components/ui/layout/Container.astro';
+import Section from '@components/ui/layout/Section.astro';
+import MarkerHeading from '@components/ui/molecules/MarkerHeading.astro';
+import { getContent } from '@data';
+import { getLocale } from '@/i18n/config';
+const { levelTest: test, schedule } = getContent(getLocale(Astro));
+const total = test.questions.length;
+const groups = schedule.groups.filter((group) => group.language === test.testLanguage);
+const progress = (current: number) => test.progress.replace('{current}', String(current)).replace('{total}', String(total));
+---
+
+<Section class="level-test" id="level-test">
+  <Container width="frame">
+    <div
+      class="level-test__frame grid gap-10 rounded-[1.75rem] bg-primary p-[clamp(1.25rem,0.5rem+3vw,4rem)] text-on-primary lg:grid-cols-[minmax(0,0.85fr)_minmax(0,1.15fr)] lg:gap-16"
+      data-level-test
+      data-correct={JSON.stringify(test.questions.map((question) => question.correct))}
+      data-levels={JSON.stringify(test.scoreToLevel)}
+      data-message={test.message}
+      data-score={test.scoreLabel}
+      data-progress={test.progress}
+      data-total={total}
+    >
+      <div class="grid content-start gap-5">
+        <MarkerHeading title={test.title} accent={test.titleAccent} tone="dark" class="text-left" />
+        <Text variant="lead" class="level-test__muted max-w-[34rem]">{test.description}</Text>
+        <div class="mt-4 grid max-w-[24rem] gap-2">
+          <p class="m-0 flex justify-between text-sm font-semibold">
+            <span data-level-progress>{progress(1)}</span>
+            <span class="level-test__muted">{test.language}</span>
+          </p>
+          <div class="h-1.5 overflow-hidden rounded-full bg-[color-mix(in_oklab,var(--color-on-primary)_16%,transparent)]">
+            <div class="level-test__bar h-full rounded-full bg-tertiary" style={`width: ${100 / total}%`} data-level-bar></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="min-h-[22rem] rounded-[1.25rem] bg-surface p-[clamp(1.25rem,0.75rem+1.5vw,2.5rem)] text-on-surface" aria-live="polite">
+        {test.questions.map((question, index) => (
+          <fieldset class="m-0 grid gap-6 border-0 p-0" data-level-step={index} hidden={index > 0}>
+            <legend class="mb-6 p-0 text-[clamp(1.35rem,1.1rem+1vw,1.9rem)] leading-snug font-bold text-pretty" lang="en">{question.question}</legend>
+            <div class="grid gap-3">
+              {question.answers.map((answer, answerIndex) => (
+                <button type="button" class="level-test__answer" data-answer={answerIndex} lang="en">
+                  <span class="level-test__key" aria-hidden="true">{String.fromCharCode(65 + answerIndex)}</span>
+                  {answer}
+                </button>
+              ))}
+            </div>
+          </fieldset>
+        ))}
+
+        <div class="grid gap-6" data-level-result hidden>
+          <div class="flex flex-wrap items-end gap-x-6 gap-y-2">
+            <p class="m-0 grid">
+              <span class="text-sm font-semibold text-on-surface-variant">{test.resultLabel}</span>
+              <span class="level-test__code font-heading" data-level-code></span>
+            </p>
+            <p class="m-0 pb-3 text-sm text-on-surface-variant" data-level-score></p>
+          </div>
+          {test.levels.map((level) => (
+            <p class="m-0 text-lg text-pretty" data-level-summary={level.code} hidden>{level.summary}</p>
+          ))}
+          <div class="grid gap-3">
+            <p class="m-0 font-semibold">{test.groupsLabel}</p>
+            <ul class="m-0 grid list-none gap-2 p-0">
+              {groups.map((group) => (
+                <li class="level-test__group" data-group-level={group.level} data-when={`${group.day} ${group.time}`} data-language={group.language} hidden>
+                  <span class="group-schedule__level">{group.level}</span>
+                  <span class="min-w-0 grow"><strong>{group.day}, {group.time}</strong><br /><span class="text-sm text-on-surface-variant">{group.places} {schedule.placesUnit} · {group.price}</span></span>
+                  <a href={test.enrolHref} class="group-schedule__enrol" data-group-enrol>{test.enrol}</a>
+                </li>
+              ))}
+            </ul>
+          </div>
+          <button type="button" class="level-test__restart" data-level-restart>{test.restart}</button>
+        </div>
+      </div>
+    </div>
+  </Container>
+</Section>
+
+<script>
+  const ORDER = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
+  const fill = (template: string, values: Record<string, string>) =>
+    Object.entries(values).reduce((text, [key, value]) => text.replaceAll(`{${key}}`, value), template);
+
+  function show(root: HTMLElement, index: number) {
+    const total = Number(root.dataset.total);
+    root.dataset.current = String(index);
+    root.querySelectorAll<HTMLElement>('[data-level-step]').forEach((step) => {
+      step.hidden = Number(step.dataset.levelStep) !== index;
+    });
+    const result = root.querySelector<HTMLElement>('[data-level-result]');
+    if (result) result.hidden = index < total;
+    const shown = Math.min(index + 1, total);
+    const progress = root.querySelector('[data-level-progress]');
+    if (progress) progress.textContent = fill(root.dataset.progress ?? '', { current: String(shown), total: String(total) });
+    const bar = root.querySelector<HTMLElement>('[data-level-bar]');
+    if (bar) bar.style.width = `${(index >= total ? 1 : shown / total) * 100}%`;
+    if (index >= total) finish(root);
+  }
+
+  function finish(root: HTMLElement) {
+    const answers = JSON.parse(root.dataset.answers ?? '[]') as number[];
+    const correct = JSON.parse(root.dataset.correct ?? '[]') as number[];
+    const levels = JSON.parse(root.dataset.levels ?? '[]') as string[];
+    const score = correct.filter((value, index) => answers[index] === value).length;
+    const level = levels[Math.min(score, levels.length - 1)];
+
+    root.querySelector('[data-level-code]')!.textContent = level;
+    root.querySelector('[data-level-score]')!.textContent = fill(root.dataset.score ?? '', { score: String(score), total: String(correct.length) });
+    root.querySelectorAll<HTMLElement>('[data-level-summary]').forEach((item) => (item.hidden = item.dataset.levelSummary !== level));
+
+    // Two groups closest to the result, preferring the same level, then one step up.
+    const rank = ORDER.indexOf(level);
+    const items = [...root.querySelectorAll<HTMLElement>('[data-group-level]')];
+    const distance = (item: HTMLElement) => {
+      const diff = ORDER.indexOf(item.dataset.groupLevel ?? '') - rank;
+      return Math.abs(diff) * 2 - (diff > 0 ? 1 : 0);
+    };
+    const picked = [...items].sort((a, b) => distance(a) - distance(b)).slice(0, 2);
+    items.forEach((item) => {
+      item.hidden = !picked.includes(item);
+      const link = item.querySelector<HTMLAnchorElement>('[data-group-enrol]');
+      if (!link) return;
+      const base = (link.getAttribute('href') ?? '').split('?')[0];
+      const message = fill(root.dataset.message ?? '', { level, group: item.dataset.groupLevel ?? '', language: item.dataset.language ?? '', when: item.dataset.when ?? '' });
+      link.href = `${base}?message=${encodeURIComponent(message)}`;
+    });
+  }
+
+  function answer(root: HTMLElement, index: number, choice: number) {
+    const answers = JSON.parse(root.dataset.answers ?? '[]') as number[];
+    answers[index] = choice;
+    root.dataset.answers = JSON.stringify(answers);
+  }
+
+  // Delegated once, so the test keeps working after ClientRouter page swaps.
+  document.addEventListener('click', (event) => {
+    const target = event.target as HTMLElement;
+
+    // The hero shows question one; answering there starts the test at question two.
+    const heroAnswer = target.closest<HTMLElement>('[data-hero-answer]');
+    if (heroAnswer) {
+      const root = document.querySelector<HTMLElement>('[data-level-test]');
+      if (!root) return;
+      root.dataset.answers = '[]';
+      answer(root, 0, Number(heroAnswer.dataset.heroAnswer));
+      show(root, 1);
+      return;
+    }
+
+    const root = target.closest<HTMLElement>('[data-level-test]');
+    if (!root) return;
+
+    if (target.closest('[data-level-restart]')) {
+      root.dataset.answers = '[]';
+      root.querySelectorAll('[data-answer][aria-pressed]').forEach((item) => item.removeAttribute('aria-pressed'));
+      show(root, 0);
+      return;
+    }
+
+    const button = target.closest<HTMLButtonElement>('[data-answer]');
+    const step = button?.closest<HTMLElement>('[data-level-step]');
+    if (!button || !step || root.dataset.locked === 'true') return;
+    const index = Number(step.dataset.levelStep);
+    step.querySelectorAll('[data-answer]').forEach((item) => item.removeAttribute('aria-pressed'));
+    button.setAttribute('aria-pressed', 'true');
+    answer(root, index, Number(button.dataset.answer));
+
+    // A short pause lets the chosen answer light up before the next question.
+    const delay = window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 0 : 320;
+    root.dataset.locked = 'true';
+    window.setTimeout(() => {
+      root.dataset.locked = 'false';
+      show(root, index + 1);
+      root.querySelector<HTMLElement>(`[data-level-step="${index + 1}"] [data-answer]`)?.focus({ preventScroll: true });
+    }, delay);
+  });
+</script>
+
+<style is:global>
+  .level-test__frame {
+    --grid-line: color-mix(in oklab, var(--color-on-primary) 6%, transparent);
+    background-image:
+      linear-gradient(var(--grid-line) 1px, transparent 1px),
+      linear-gradient(90deg, var(--grid-line) 1px, transparent 1px);
+    background-size: 1.75rem 1.75rem;
+  }
+  .level-test__muted { color: color-mix(in oklab, var(--color-on-primary) 72%, transparent); }
+  .level-test__bar { transition: width 0.45s cubic-bezier(0.16, 1, 0.3, 1); }
+
+  .level-test__answer {
+    display: flex;
+    align-items: center;
+    gap: 0.9rem;
+    width: 100%;
+    min-height: 3.5rem;
+    padding: 0.6rem 1rem 0.6rem 0.6rem;
+    border: 1px solid var(--color-outline-variant);
+    border-radius: 0.9rem;
+    background: var(--color-surface);
+    color: var(--ui-text-on-light);
+    font-family: var(--font-serif);
+    font-style: italic;
+    font-size: 1.2rem;
+    text-align: left;
+    cursor: pointer;
+    transition: background-color 0.25s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+  }
+  .level-test__key {
+    display: grid;
+    place-items: center;
+    width: 2.25rem;
+    height: 2.25rem;
+    flex-shrink: 0;
+    border-radius: 0.6rem;
+    background: var(--color-surface-container-low);
+    font-family: var(--font-sans);
+    font-style: normal;
+    font-size: 0.875rem;
+    font-weight: 800;
+  }
+  .level-test__answer:hover { border-color: var(--color-brand-primary); }
+  .level-test__answer:focus-visible { outline: 2px solid var(--color-brand-primary); outline-offset: 2px; }
+  .level-test__answer[aria-pressed='true'] { background: var(--color-brand-accent); border-color: var(--color-brand-accent); }
+  .level-test__answer[aria-pressed='true'] .level-test__key { background: var(--color-brand-primary); color: var(--color-on-primary); }
+
+  .level-test__code { font-size: clamp(4rem, 3rem + 4vw, 6.5rem); font-weight: 800; line-height: 0.9; letter-spacing: -0.04em; }
+  .level-test__group {
+    display: flex;
+    align-items: center;
+    gap: 0.9rem;
+    padding: 0.75rem 0.75rem 0.75rem 1rem;
+    border: 1px solid var(--color-outline-variant);
+    border-radius: 0.9rem;
+  }
+  .level-test__group[hidden] { display: none; }
+  .level-test__restart {
+    justify-self: start;
+    padding: 0;
+    border: 0;
+    background: none;
+    color: var(--ui-text-on-light);
+    font: inherit;
+    font-weight: 700;
+    text-decoration: underline;
+    text-underline-offset: 0.25em;
+    cursor: pointer;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .level-test__bar, .level-test__answer { transition: none; }
+  }
+</style>

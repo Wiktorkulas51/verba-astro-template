@@ -1,0 +1,213 @@
+---
+// Why: the brand yellow with a notebook grid is the whole hero, so the school reads as a classroom,
+// and the first level-test question on the photo invites a click before any scrolling.
+import Heading from '@components/ui/atoms/Heading.astro';
+import Text from '@components/ui/atoms/Text.astro';
+import Button from '@components/ui/atoms/Button.astro';
+import ImageSlot from '@components/ui/atoms/ImageSlot.astro';
+import Container from '@components/ui/layout/Container.astro';
+import RatingStars from '@components/ui/atoms/RatingStars.astro';
+import { getContent } from '@data';
+import { getLocale } from '@/i18n/config';
+const { hero } = getContent(getLocale(Astro));
+
+const accentIndex = hero.titleAccent ? hero.title.indexOf(hero.titleAccent) : -1;
+const titleBefore = accentIndex >= 0 ? hero.title.slice(0, accentIndex) : hero.title;
+const titleAfter = accentIndex >= 0 ? hero.title.slice(accentIndex + hero.titleAccent!.length) : '';
+---
+
+<section class="home-hero" data-motion-section>
+  <Container width="frame">
+    <div class="home-hero__frame">
+      <div class="home-hero__copy">
+        <p class="home-hero__rating">
+          <RatingStars />
+          <span><strong>{hero.rating.score}</strong> {hero.rating.label}</span>
+        </p>
+        <Heading level={1} variant="hero" class="home-hero__title">
+          {titleBefore}{accentIndex >= 0 && <em class="home-hero__foreign" lang="und">{hero.titleAccent}</em>}{titleAfter}
+        </Heading>
+        <Text variant="lead" class="home-hero__lead">{hero.description}</Text>
+        <div class="home-hero__actions">
+          <Button href={hero.primaryCta.href} variant="primary" size="lg">{hero.primaryCta.label}</Button>
+          <Button href={hero.secondaryCta.href} variant="outline" size="lg" class="home-hero__outline">{hero.secondaryCta.label}</Button>
+        </div>
+      </div>
+
+      <div class="home-hero__visual">
+        <ImageSlot class="home-hero__media" {...hero.image} loading="eager">
+          <p class="home-hero__note">{hero.imageNote}</p>
+        </ImageSlot>
+        {hero.quiz && (
+          <div class="home-hero__quiz">
+            <p class="home-hero__quiz-label">{hero.quiz.label}</p>
+            <p class="home-hero__quiz-question" lang="en">{hero.quiz.question}</p>
+            <div class="home-hero__quiz-answers">
+              {hero.quiz.answers.map((answer, index) => (
+                <a class="home-hero__quiz-answer" href="#level-test" data-hero-answer={index} lang="en">{answer}</a>
+              ))}
+            </div>
+          </div>
+        )}
+      </div>
+    </div>
+  </Container>
+</section>
+
+<style is:global>
+  .home-hero {
+    padding-top: calc(var(--site-header-height, 5.75rem) + 0.75rem);
+    padding-bottom: 0.5rem;
+  }
+  .home-hero__frame {
+    --hero-grid-line: color-mix(in oklab, var(--color-brand-primary) 9%, transparent);
+    display: grid;
+    gap: 2rem;
+    padding: clamp(1.5rem, 1rem + 3vw, 3.5rem);
+    padding-bottom: clamp(1.25rem, 0.75rem + 2vw, 2.5rem);
+    border-radius: 1.75rem;
+    color: var(--ui-text-on-light);
+    background-color: var(--color-brand-accent);
+    /* Notebook squares: the decoration that ties the hero to a classroom. */
+    background-image:
+      linear-gradient(var(--hero-grid-line) 1px, transparent 1px),
+      linear-gradient(90deg, var(--hero-grid-line) 1px, transparent 1px);
+    background-size: 1.75rem 1.75rem;
+    background-position: -1px -1px;
+  }
+  .home-hero__copy {
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+    align-self: center;
+  }
+  .home-hero__rating {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.6rem;
+    margin: 0;
+    font-size: 0.9375rem;
+    --ui-rating-color: var(--color-brand-primary);
+  }
+  .home-hero__rating strong { font-weight: 800; }
+  .home-hero__title {
+    max-width: 13ch;
+    font-weight: 800;
+    font-size: clamp(2.6rem, 1.6rem + 4.2vw, 5.25rem);
+    line-height: 0.98;
+    letter-spacing: -0.035em;
+    text-wrap: balance;
+  }
+  .home-hero__foreign {
+    position: relative;
+    font-family: var(--font-serif);
+    font-style: italic;
+    font-weight: 400;
+    letter-spacing: -0.01em;
+    line-height: 0;
+    padding: 0 0.08em;
+    background-image: linear-gradient(transparent 52%, var(--color-surface) 52%, var(--color-surface) 84%, transparent 84%);
+    background-repeat: no-repeat;
+  }
+  .home-hero__lead {
+    max-width: 40ch;
+    text-wrap: pretty;
+    color: var(--ui-text-on-light);
+  }
+  .home-hero__actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    margin-top: 0.5rem;
+  }
+  .home-hero__outline {
+    color: var(--ui-text-on-light);
+    border-color: color-mix(in oklab, var(--color-brand-primary) 40%, transparent);
+    background: transparent;
+  }
+  .home-hero__visual {
+    position: relative;
+    display: grid;
+  }
+  .home-hero__media {
+    height: clamp(20rem, 70vw, 34rem);
+    border-radius: 1.25rem;
+  }
+  .home-hero__media > img { object-position: 50% 30%; }
+  .home-hero__note {
+    position: absolute;
+    top: 1rem;
+    left: 1rem;
+    margin: 0;
+    padding: 0.55rem 0.9rem;
+    border-radius: 0.75rem;
+    background: var(--color-brand-primary);
+    color: var(--color-on-primary);
+    font-size: 0.875rem;
+    font-weight: 600;
+  }
+  .home-hero__quiz {
+    position: relative;
+    display: grid;
+    gap: 0.6rem;
+    margin: -3.5rem 0.75rem 0;
+    padding: 1.1rem 1.25rem 1.25rem;
+    border-radius: 1rem;
+    background: var(--color-surface);
+    box-shadow: var(--ui-elevation-strong);
+  }
+  .home-hero__quiz p { margin: 0; }
+  .home-hero__quiz-label {
+    font-size: 0.8125rem;
+    font-weight: 600;
+    color: var(--ui-text-on-light-subtle);
+  }
+  .home-hero__quiz-question {
+    font-size: 1.2rem;
+    font-weight: 700;
+    line-height: 1.3;
+  }
+  .home-hero__quiz-answers {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-top: 0.25rem;
+  }
+  .home-hero__quiz-answer {
+    padding: 0.55rem 0.95rem;
+    border: 1px solid var(--color-outline-variant);
+    border-radius: 0.65rem;
+    font-family: var(--font-serif);
+    font-style: italic;
+    font-size: 1.05rem;
+    color: var(--ui-text-on-light);
+    text-decoration: none;
+    transition: background-color 250ms cubic-bezier(0.16, 1, 0.3, 1), border-color 250ms cubic-bezier(0.16, 1, 0.3, 1), transform 250ms cubic-bezier(0.16, 1, 0.3, 1);
+  }
+  .home-hero__quiz-answer:hover,
+  .home-hero__quiz-answer:focus-visible {
+    background: var(--color-brand-accent);
+    border-color: var(--color-brand-accent);
+    transform: translateY(-1px);
+  }
+  @media (min-width: 64rem) {
+    .home-hero__frame {
+      grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr);
+      gap: 3rem;
+      min-height: clamp(34rem, calc(100svh - var(--site-header-height, 5.75rem) - 2rem), 42rem);
+    }
+    .home-hero__visual { align-self: stretch; }
+    .home-hero__media { height: 100%; min-height: 30rem; }
+    .home-hero__quiz {
+      position: absolute;
+      left: -2.5rem;
+      bottom: 1.5rem;
+      width: min(24rem, 90%);
+      margin: 0;
+    }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .home-hero__quiz-answer { transition: none; }
+  }
+</style>

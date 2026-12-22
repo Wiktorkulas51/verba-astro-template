@@ -1,0 +1,36 @@
+{
+  "seo": {
+    "title": "Polityka prywatności | Verba, szkoła językowa",
+    "description": "Jakie dane przetwarzamy, gdy się z nami kontaktujesz, i po co."
+  },
+  "label": "Prywatność",
+  "tagline": "Prawne",
+  "title": "Polityka prywatności",
+  "lead": "Jakie dane przetwarzamy, gdy się z nami kontaktujesz, i po co.",
+  "sections": [
+    {
+      "heading": "Administrator danych",
+      "body": "Administratorem danych jest Verba Szkoła Języków Obcych, ul. Stare Miasto 12, 10-026 Olsztyn. W sprawach danych osobowych napisz na adres kontakt@verba-olsztyn.pl albo zadzwoń: +48 89 527 14 63."
+    },
+    {
+      "heading": "Jakie dane przetwarzamy",
+      "body": "Imię i nazwisko, telefon lub adres e-mail oraz treść wiadomości, które podajesz podczas kontaktu z nami."
+    },
+    {
+      "heading": "Po co ich używamy",
+      "body": "Odpowiadamy na pytania, zapisujemy na kursy i prowadzimy korespondencję. Nie sprzedajemy danych i nie wysyłamy reklam bez zgody."
+    },
+    {
+      "heading": "Jak długo je przechowujemy",
+      "body": "Tak długo, jak trwa korespondencja lub współpraca. Dokumenty rozliczeniowe przechowujemy przez okres wymagany przepisami."
+    },
+    {
+      "heading": "Twoje prawa",
+      "body": "Możesz poprosić o dostęp do danych, ich poprawienie, usunięcie lub ograniczenie przetwarzania. Możesz też złożyć skargę do Prezesa Urzędu Ochrony Danych Osobowych."
+    },
+    {
+      "heading": "Pliki cookies",
+      "body": "Strona zapisuje na Twoim urządzeniu wybór z banera zgody. Szczegóły opisuje polityka cookies."
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+---
+import Layout from '@layouts/Layout.astro';
+import Container from '@components/ui/layout/Container.astro';
+import Section from '@components/ui/layout/Section.astro';
+import PageHero from '@components/ui/molecules/PageHero.astro';
+import ContentRows from '@components/ui/molecules/ContentRows.astro';
+import ProofSplit from '@components/ui/sections/ProofSplit.astro';
+import CtaPanel from '@components/ui/sections/CtaPanel.astro';
+import { getContent } from '@data';
+import { getLocale } from '@/i18n/config';
+
+const locale = getLocale(Astro);
+const { aboutPage } = getContent(locale);
+---
+
+<Layout title={aboutPage.seo.title} description={aboutPage.seo.description}>
+  <PageHero
+    variant="banner"
+    title={aboutPage.title}
+    pageLabel={aboutPage.label}
+    description={aboutPage.lead}
+    primaryAction={aboutPage.cta}
+    image={{ src: aboutPage.heroImage?.src, alt: aboutPage.heroImage?.alt ?? '' }}
+    imagePlaceholder={locale === 'pl' ? 'Nasz zespół podczas zajęć z uczniami.' : 'Our team during a lesson with students.'}
+    imageNote={aboutPage.heroImage?.note}
+  />
+  <Section>
+    <Container>
+      <ContentRows sections={aboutPage.sections} />
+    </Container>
+  </Section>
+  <ProofSplit />
+  <CtaPanel />
+</Layout>

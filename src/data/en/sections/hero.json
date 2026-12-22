@@ -1,0 +1,32 @@
+{
+  "title": "Say hola to a new language",
+  "titleAccent": "hola",
+  "description": "Small groups of up to 8 people in Olsztyn. English, German, Spanish, Italian and Polish for foreigners, at a pace that suits you.",
+  "primaryCta": {
+    "label": "Take the level test",
+    "href": "/#level-test"
+  },
+  "secondaryCta": {
+    "label": "Student stories",
+    "href": "/work/"
+  },
+  "rating": {
+    "score": "4.9",
+    "label": "student rating"
+  },
+  "image": {
+    "alt": "Adults learning with a teacher at a table",
+    "placeholder": "Teacher and adult students at a table",
+    "src": "/images/demo/verba-hero-portrait.webp"
+  },
+  "imageNote": "Small groups, real conversations",
+  "quiz": {
+    "label": "Level test, question 1 of 6",
+    "question": "I ___ in Olsztyn since 2020.",
+    "answers": [
+      "live",
+      "have lived",
+      "am living"
+    ]
+  }
+}
